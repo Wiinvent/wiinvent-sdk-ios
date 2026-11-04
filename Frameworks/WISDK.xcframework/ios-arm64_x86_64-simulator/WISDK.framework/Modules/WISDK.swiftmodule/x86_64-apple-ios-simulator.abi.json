@@ -23177,7 +23177,7 @@
     {
       "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/instream\/WiAdsSkipButton.swift",
       "kind": "IntegerLiteral",
-      "offset": 1275,
+      "offset": 979,
       "length": 1,
       "value": "5"
     },
@@ -23317,98 +23317,98 @@
     {
       "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WI3rdWelcomeBannerAdWebView.swift",
       "kind": "IntegerLiteral",
-      "offset": 3865,
-      "length": 2,
-      "value": "10"
-    },
-    {
-      "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WI3rdWelcomeBannerAdWebView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 3878,
-      "length": 2,
-      "value": "24"
-    },
-    {
-      "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WI3rdWelcomeBannerAdWebView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 3890,
-      "length": 2,
-      "value": "10"
-    },
-    {
-      "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WI3rdWelcomeBannerAdWebView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 3904,
-      "length": 2,
-      "value": "24"
-    },
-    {
-      "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WI3rdWelcomeBannerAdWebView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 4182,
+      "offset": 3918,
       "length": 2,
       "value": "22"
     },
     {
       "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WI3rdWelcomeBannerAdWebView.swift",
       "kind": "IntegerLiteral",
-      "offset": 4187,
+      "offset": 3923,
       "length": 2,
       "value": "18"
     },
     {
       "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WI3rdWelcomeBannerAdWebView.swift",
       "kind": "FloatLiteral",
-      "offset": 4341,
+      "offset": 3992,
       "length": 3,
       "value": "0.6"
     },
     {
       "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WI3rdWelcomeBannerAdWebView.swift",
       "kind": "IntegerLiteral",
-      "offset": 4382,
+      "offset": 4033,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WI3rdWelcomeBannerAdWebView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4082,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WI3rdWelcomeBannerAdWebView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4092,
+      "length": 2,
+      "value": "24"
+    },
+    {
+      "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WI3rdWelcomeBannerAdWebView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4104,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WI3rdWelcomeBannerAdWebView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4115,
+      "length": 2,
+      "value": "24"
+    },
+    {
+      "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WI3rdWelcomeBannerAdWebView.swift",
       "kind": "BooleanLiteral",
-      "offset": 4510,
+      "offset": 4244,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WI3rdWelcomeBannerAdWebView.swift",
       "kind": "IntegerLiteral",
-      "offset": 4732,
+      "offset": 4466,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WI3rdWelcomeBannerAdWebView.swift",
       "kind": "BooleanLiteral",
-      "offset": 4826,
+      "offset": 4560,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WI3rdWelcomeBannerAdWebView.swift",
       "kind": "BooleanLiteral",
-      "offset": 4860,
+      "offset": 4594,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WI3rdWelcomeBannerAdWebView.swift",
       "kind": "IntegerLiteral",
-      "offset": 5019,
+      "offset": 4753,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WI3rdWelcomeBannerAdWebView.swift",
       "kind": "IntegerLiteral",
-      "offset": 9126,
+      "offset": 8860,
       "length": 1,
       "value": "7"
     },
@@ -23814,7 +23814,7 @@
     {
       "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIComboWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 23710,
+      "offset": 23220,
       "length": 1,
       "value": "6"
     },
@@ -24199,7 +24199,7 @@
     {
       "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIVastWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 18553,
+      "offset": 18324,
       "length": 1,
       "value": "7"
     },
@@ -24542,84 +24542,84 @@
     {
       "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIImageWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1021,
-      "length": 2,
-      "value": "10"
-    },
-    {
-      "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIImageWelcomeAdView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1034,
-      "length": 2,
-      "value": "24"
-    },
-    {
-      "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIImageWelcomeAdView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1046,
-      "length": 2,
-      "value": "10"
-    },
-    {
-      "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIImageWelcomeAdView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1060,
-      "length": 2,
-      "value": "24"
-    },
-    {
-      "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIImageWelcomeAdView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1338,
+      "offset": 1074,
       "length": 2,
       "value": "22"
     },
     {
       "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIImageWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1343,
+      "offset": 1079,
       "length": 2,
       "value": "18"
     },
     {
       "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIImageWelcomeAdView.swift",
       "kind": "FloatLiteral",
-      "offset": 1497,
+      "offset": 1148,
       "length": 3,
       "value": "0.6"
     },
     {
       "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIImageWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1538,
+      "offset": 1189,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIImageWelcomeAdView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1238,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIImageWelcomeAdView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1248,
+      "length": 2,
+      "value": "24"
+    },
+    {
+      "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIImageWelcomeAdView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1260,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIImageWelcomeAdView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1271,
+      "length": 2,
+      "value": "24"
+    },
+    {
+      "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIImageWelcomeAdView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1666,
+      "offset": 1400,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIImageWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1880,
+      "offset": 1614,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIImageWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2140,
+      "offset": 1874,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/dangnam\/Projects\/Wiinvent\/SDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIImageWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 5591,
+      "offset": 5325,
       "length": 1,
       "value": "7"
     },
