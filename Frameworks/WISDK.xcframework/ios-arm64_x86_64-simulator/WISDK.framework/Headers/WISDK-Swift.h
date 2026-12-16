@@ -716,11 +716,20 @@ typedef SWIFT_ENUM(NSInteger, WIContentType, open) {
   WIContentTypeSHORT_VOD = 3,
 };
 
+SWIFT_CLASS("_TtC5WISDK15WIDomainFactory")
+@interface WIDomainFactory : NSObject
+@property (nonatomic, copy) NSString * _Nullable domainCustom;
++ (WIDomainFactory * _Nonnull)shared SWIFT_WARN_UNUSED_RESULT;
+- (NSString * _Nonnull)getDomainWithEnv:(enum WIEnvironment)env SWIFT_WARN_UNUSED_RESULT;
+- (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
+@end
+
 typedef SWIFT_ENUM(NSInteger, WIEnvironment, open) {
   WIEnvironmentSANDBOX = 0,
   WIEnvironmentPRODUCTION = 1,
   WIEnvironmentVIETTEL_PRODUCTION = 2,
   WIEnvironmentWIINVENT_PRODUCTION = 3,
+  WIEnvironmentCUSTOM = 4,
 };
 
 SWIFT_CLASS("_TtC5WISDK10WIGameData")
@@ -1673,11 +1682,20 @@ typedef SWIFT_ENUM(NSInteger, WIContentType, open) {
   WIContentTypeSHORT_VOD = 3,
 };
 
+SWIFT_CLASS("_TtC5WISDK15WIDomainFactory")
+@interface WIDomainFactory : NSObject
+@property (nonatomic, copy) NSString * _Nullable domainCustom;
++ (WIDomainFactory * _Nonnull)shared SWIFT_WARN_UNUSED_RESULT;
+- (NSString * _Nonnull)getDomainWithEnv:(enum WIEnvironment)env SWIFT_WARN_UNUSED_RESULT;
+- (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
+@end
+
 typedef SWIFT_ENUM(NSInteger, WIEnvironment, open) {
   WIEnvironmentSANDBOX = 0,
   WIEnvironmentPRODUCTION = 1,
   WIEnvironmentVIETTEL_PRODUCTION = 2,
   WIEnvironmentWIINVENT_PRODUCTION = 3,
+  WIEnvironmentCUSTOM = 4,
 };
 
 SWIFT_CLASS("_TtC5WISDK10WIGameData")

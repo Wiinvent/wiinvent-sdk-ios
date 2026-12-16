@@ -272,7 +272,7 @@ extension WISDK::WILoggable {
   @objc deinit
 }
 @objc public enum WIEnvironment : Swift::Int, Swift::RawRepresentable {
-  case SANDBOX, PRODUCTION, VIETTEL_PRODUCTION, WIINVENT_PRODUCTION
+  case SANDBOX, PRODUCTION, VIETTEL_PRODUCTION, WIINVENT_PRODUCTION, CUSTOM
   public typealias RawValue = Swift::String
   public var rawValue: WISDK::WIEnvironment.WISDK::RawValue {
     get
@@ -476,12 +476,15 @@ extension UIKit::UICollectionView {
   @objc public init(accountId: Swift::String?, channelId: Swift::String?, streamId: Swift::String?, token: Swift::String?, env: WISDK::WIEnvironment)
   @objc deinit
 }
-@_hasMissingDesignatedInitializers open class WIDomainFactory {
-  public class func shared() -> WISDK::WIDomainFactory
+@objc @_inheritsConvenienceInitializers open class WIDomainFactory : ObjectiveC::NSObject {
+  @objc public var domainCustom: Swift::String?
+  @objc public class func shared() -> WISDK::WIDomainFactory
+  public func setDomainCustom(_ domain: Swift::String?)
   public func getGameUrl(env: WISDK::WIEnvironment) -> Swift::String
   public func getOverlayUrl(type: WISDK::WIOverlayData.WISDK::OverlayType, env: WISDK::WIEnvironment) -> Swift::String
   public func welcomeWebViewUrl(domainUrl: Swift::String?, env: WISDK::WIEnvironment) -> Swift::String
-  public func getDomain(env: WISDK::WIEnvironment) -> Swift::String
+  @objc public func getDomain(env: WISDK::WIEnvironment) -> Swift::String
+  @objc override dynamic public init()
   @objc deinit
 }
 @objc @_inheritsConvenienceInitializers open class WIWelcomeAdManager : ObjectiveC::NSObject, WISDK::WIWelcomeAdDelegate {
