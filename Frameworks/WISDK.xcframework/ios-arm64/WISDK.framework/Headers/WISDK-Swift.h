@@ -678,6 +678,8 @@ SWIFT_CLASS("_TtC5WISDK20WIAdsInStreamManager")
 - (void)contentComplete;
 - (void)movedToBackground;
 - (void)resume;
+/// Sets the video ad playback volume, clamped to [0.0, 1.0] (relative to device volume).
+- (void)setVolume:(float)volume;
 - (void)skip;
 - (void)discardAdBreak;
 - (void)destroy;
@@ -912,6 +914,8 @@ SWIFT_PROTOCOL("_TtP5WISDK19WIWelcomeAdDelegate_")
 SWIFT_CLASS("_TtC5WISDK18WIWelcomeAdManager")
 @interface WIWelcomeAdManager : NSObject <WIWelcomeAdDelegate>
 - (void)requestAdsWithRequestData:(WIWelcomeAdData * _Nonnull)requestData container:(UIView * _Null_unspecified)container viewController:(UIViewController * _Nonnull)viewController delegate:(id <WIWelcomeAdDelegate> _Nullable)delegate vastLoadTimeout:(float)vastLoadTimeout loadVideoTimeout:(NSTimeInterval)loadVideoTimeout bufferingVideoTimeout:(NSTimeInterval)bufferingVideoTimeout bitrate:(NSInteger)bitrate skipDuration:(NSInteger)skipDuration levelLog:(enum WILevelLog)levelLog friendlyObstructionList:(NSArray<IMAFriendlyObstruction *> * _Nullable)friendlyObstructionList;
+/// Sets the welcome video ad playback volume, clamped to [0.0, 1.0] (relative to device volume).
+- (void)setVolume:(float)volume;
 /// Tears down whichever welcome ad view is currently live. Only one of these
 /// is ever non-nil at a time (the format decides which), so no format check
 /// is needed - destroying the VAST/COMBO views is what stops IMA audio.

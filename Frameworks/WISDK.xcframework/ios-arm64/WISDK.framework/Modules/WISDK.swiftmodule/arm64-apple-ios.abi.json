@@ -2848,6 +2848,34 @@
           },
           {
             "kind": "Function",
+            "name": "setVolume",
+            "printedName": "setVolume(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@WISDK@objc(cs)WIAdsInStreamManager(im)setVolume:",
+            "mangledName": "$s5WISDK20WIAdsInStreamManagerC9setVolumeyySfF",
+            "moduleName": "WISDK",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "skip",
             "printedName": "skip()",
             "children": [
@@ -19942,6 +19970,34 @@
           },
           {
             "kind": "Function",
+            "name": "setVolume",
+            "printedName": "setVolume(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@WISDK@objc(cs)WIWelcomeAdManager(im)setVolume:",
+            "mangledName": "$s5WISDK18WIWelcomeAdManagerC9setVolumeyySfF",
+            "moduleName": "WISDK",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "remove",
             "printedName": "remove()",
             "children": [
@@ -22906,43 +22962,50 @@
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/instream\/WIAdsInStreamManager.swift",
+      "kind": "FloatLiteral",
+      "offset": 2733,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/instream\/WIAdsInStreamManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 2802,
+      "offset": 2838,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/instream\/WIAdsInStreamManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 2839,
+      "offset": 2875,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/instream\/WIAdsInStreamManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 2881,
+      "offset": 2917,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/instream\/WIAdsInStreamManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 2900,
+      "offset": 2936,
       "length": 4,
       "value": "2500"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/instream\/WIAdsInStreamManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 2964,
+      "offset": 3000,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/instream\/WIAdsInStreamManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 2991,
+      "offset": 3027,
       "length": 1,
       "value": "6"
     },
@@ -23781,85 +23844,92 @@
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIComboWelcomeAdView.swift",
+      "kind": "FloatLiteral",
+      "offset": 1799,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIComboWelcomeAdView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1824,
+      "offset": 1860,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIComboWelcomeAdView.swift",
       "kind": "BooleanLiteral",
-      "offset": 2161,
+      "offset": 2197,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIComboWelcomeAdView.swift",
       "kind": "BooleanLiteral",
-      "offset": 2203,
+      "offset": 2239,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIComboWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2282,
+      "offset": 2318,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIComboWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2285,
+      "offset": 2321,
       "length": 1,
       "value": "9"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIComboWelcomeAdView.swift",
       "kind": "StringLiteral",
-      "offset": 2471,
+      "offset": 2507,
       "length": 7,
       "value": "\"Check\""
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIComboWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 6597,
+      "offset": 6633,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIComboWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 6634,
+      "offset": 6670,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIComboWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 6676,
+      "offset": 6712,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIComboWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 6695,
+      "offset": 6731,
       "length": 4,
       "value": "2500"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIComboWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 6721,
+      "offset": 6757,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIComboWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 23303,
+      "offset": 23413,
       "length": 1,
       "value": "6"
     },
@@ -24194,57 +24264,64 @@
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIVastWelcomeAdView.swift",
+      "kind": "FloatLiteral",
+      "offset": 1819,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIVastWelcomeAdView.swift",
       "kind": "BooleanLiteral",
-      "offset": 2118,
+      "offset": 2154,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIVastWelcomeAdView.swift",
       "kind": "BooleanLiteral",
-      "offset": 2160,
+      "offset": 2196,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIVastWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2630,
+      "offset": 2666,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIVastWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2667,
+      "offset": 2703,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIVastWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2709,
+      "offset": 2745,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIVastWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2728,
+      "offset": 2764,
       "length": 4,
       "value": "2500"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIVastWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2754,
+      "offset": 2790,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIVastWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 18407,
+      "offset": 18517,
       "length": 1,
       "value": "7"
     },
@@ -24341,141 +24418,148 @@
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
+      "kind": "FloatLiteral",
+      "offset": 892,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 1279,
+      "offset": 1315,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 1316,
+      "offset": 1352,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 1358,
+      "offset": 1394,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 1377,
+      "offset": 1413,
       "length": 4,
       "value": "2500"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 1403,
+      "offset": 1439,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 8922,
+      "offset": 8958,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 10114,
+      "offset": 10150,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 10151,
+      "offset": 10187,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 10193,
+      "offset": 10229,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 10212,
+      "offset": 10248,
       "length": 4,
       "value": "2500"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 10238,
+      "offset": 10274,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 11785,
+      "offset": 11857,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 11822,
+      "offset": 11894,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 11864,
+      "offset": 11936,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 11883,
+      "offset": 11955,
       "length": 4,
       "value": "2500"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 11909,
+      "offset": 11981,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 13451,
+      "offset": 13560,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 13483,
+      "offset": 13592,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 14320,
+      "offset": 14429,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 14352,
+      "offset": 14461,
       "length": 1,
       "value": "6"
     },

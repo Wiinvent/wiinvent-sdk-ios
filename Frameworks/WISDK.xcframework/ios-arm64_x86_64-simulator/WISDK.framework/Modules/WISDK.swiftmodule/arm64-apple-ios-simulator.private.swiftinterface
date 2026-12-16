@@ -98,6 +98,7 @@ import _SwiftConcurrencyShims
   @objc public func contentComplete()
   @objc public func movedToBackground()
   @objc public func resume()
+  @objc public func setVolume(_ volume: Swift::Float)
   @objc public func skip()
   @objc public func discardAdBreak()
   @objc public func destroy()
@@ -486,6 +487,7 @@ extension UIKit::UICollectionView {
 @objc @_inheritsConvenienceInitializers open class WIWelcomeAdManager : ObjectiveC::NSObject, WISDK::WIWelcomeAdDelegate {
   public class func shared() -> WISDK::WIWelcomeAdManager
   @objc public func requestAds(requestData: WISDK::WIWelcomeAdData, container: UIKit::UIView!, viewController: UIKit::UIViewController, delegate: (any WISDK::WIWelcomeAdDelegate)?, vastLoadTimeout: Swift::Float = 10, loadVideoTimeout: Foundation::TimeInterval = 10, bufferingVideoTimeout: Foundation::TimeInterval = 10, bitrate: Swift::Int = 2500, skipDuration: Swift::Int = 0, levelLog: WISDK::WILevelLog = WILevelLog.NODE, friendlyObstructionList: [GoogleInteractiveMediaAds::IMAFriendlyObstruction]? = nil)
+  @objc public func setVolume(_ volume: Swift::Float)
   @objc public func remove()
   @objc public func onDisplayAds()
   @objc public func onNoAds()
