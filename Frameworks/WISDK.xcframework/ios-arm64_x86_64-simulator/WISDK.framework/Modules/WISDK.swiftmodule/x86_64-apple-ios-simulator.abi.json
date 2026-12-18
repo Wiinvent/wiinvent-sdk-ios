@@ -1665,6 +1665,124 @@
         "printedName": "WIWelcomeAdData",
         "children": [
           {
+            "kind": "Var",
+            "name": "userInfo",
+            "printedName": "userInfo",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@WISDK@objc(cs)WIWelcomeAdData(py)userInfo",
+            "mangledName": "$s5WISDK15WIWelcomeAdDataC8userInfoSSSgvp",
+            "moduleName": "WISDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@WISDK@objc(cs)WIWelcomeAdData(im)userInfo",
+                "mangledName": "$s5WISDK15WIWelcomeAdDataC8userInfoSSSgvg",
+                "moduleName": "WISDK",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@WISDK@objc(cs)WIWelcomeAdData(im)setUserInfo:",
+                "mangledName": "$s5WISDK15WIWelcomeAdDataC8userInfoSSSgvs",
+                "moduleName": "WISDK",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:5WISDK15WIWelcomeAdDataC8userInfoSSSgvM",
+                "mangledName": "$s5WISDK15WIWelcomeAdDataC8userInfoSSSgvM",
+                "moduleName": "WISDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init(accountId:transId:age:gender:userId:userImpressionLimit:adPendingTime:env:segments:)",
@@ -2843,34 +2961,6 @@
             "declAttributes": [
               "AccessControl",
               "ObjC"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "setVolume",
-            "printedName": "setVolume(_:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Float",
-                "printedName": "Swift.Float",
-                "usr": "s:Sf"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "c:@M@WISDK@objc(cs)WIAdsInStreamManager(im)setVolume:",
-            "mangledName": "$s5WISDK20WIAdsInStreamManagerC9setVolumeyySfF",
-            "moduleName": "WISDK",
-            "declAttributes": [
-              "AccessControl",
-              "ObjC",
-              "RawDocComment"
             ],
             "funcSelfKind": "NonMutating"
           },
@@ -5321,6 +5411,124 @@
         "name": "WIAdBannerRequest",
         "printedName": "WIAdBannerRequest",
         "children": [
+          {
+            "kind": "Var",
+            "name": "userInfo",
+            "printedName": "userInfo",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@WISDK@objc(cs)WIAdBannerRequest(py)userInfo",
+            "mangledName": "$s5WISDK17WIAdBannerRequestC8userInfoSSSgvp",
+            "moduleName": "WISDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@WISDK@objc(cs)WIAdBannerRequest(im)userInfo",
+                "mangledName": "$s5WISDK17WIAdBannerRequestC8userInfoSSSgvg",
+                "moduleName": "WISDK",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@WISDK@objc(cs)WIAdBannerRequest(im)setUserInfo:",
+                "mangledName": "$s5WISDK17WIAdBannerRequestC8userInfoSSSgvs",
+                "moduleName": "WISDK",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:5WISDK17WIAdBannerRequestC8userInfoSSSgvM",
+                "mangledName": "$s5WISDK17WIAdBannerRequestC8userInfoSSSgvM",
+                "moduleName": "WISDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
           {
             "kind": "Constructor",
             "name": "init",
@@ -10666,23 +10874,6 @@
         ]
       },
       {
-        "kind": "Import",
-        "name": "AVFoundation",
-        "printedName": "AVFoundation",
-        "declKind": "Import",
-        "moduleName": "WISDK"
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "WISDK",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
         "kind": "TypeDecl",
         "name": "WIEnvironment",
         "printedName": "WIEnvironment",
@@ -10850,47 +11041,6 @@
               "ObjC"
             ],
             "fixedbinaryorder": 3
-          },
-          {
-            "kind": "Var",
-            "name": "CUSTOM",
-            "printedName": "CUSTOM",
-            "children": [
-              {
-                "kind": "TypeFunc",
-                "name": "Function",
-                "printedName": "(WISDK.WIEnvironment.Type) -> WISDK.WIEnvironment",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "WIEnvironment",
-                    "printedName": "WISDK.WIEnvironment",
-                    "usr": "c:@M@WISDK@E@WIEnvironment"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Metatype",
-                    "printedName": "WISDK.WIEnvironment.Type",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "WIEnvironment",
-                        "printedName": "WISDK.WIEnvironment",
-                        "usr": "c:@M@WISDK@E@WIEnvironment"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "declKind": "EnumElement",
-            "usr": "c:@M@WISDK@E@WIEnvironment@WIEnvironmentCUSTOM",
-            "mangledName": "$s5WISDK13WIEnvironmentO6CUSTOMyA2CmF",
-            "moduleName": "WISDK",
-            "declAttributes": [
-              "ObjC"
-            ],
-            "fixedbinaryorder": 4
           },
           {
             "kind": "Var",
@@ -12396,6 +12546,124 @@
         "name": "WI3rdBannerAdData",
         "printedName": "WI3rdBannerAdData",
         "children": [
+          {
+            "kind": "Var",
+            "name": "userInfo",
+            "printedName": "userInfo",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@WISDK@objc(cs)WI3rdBannerAdData(py)userInfo",
+            "mangledName": "$s5WISDK17WI3rdBannerAdDataC8userInfoSSSgvp",
+            "moduleName": "WISDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@WISDK@objc(cs)WI3rdBannerAdData(im)userInfo",
+                "mangledName": "$s5WISDK17WI3rdBannerAdDataC8userInfoSSSgvg",
+                "moduleName": "WISDK",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@WISDK@objc(cs)WI3rdBannerAdData(im)setUserInfo:",
+                "mangledName": "$s5WISDK17WI3rdBannerAdDataC8userInfoSSSgvs",
+                "moduleName": "WISDK",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:5WISDK17WI3rdBannerAdDataC8userInfoSSSgvM",
+                "mangledName": "$s5WISDK17WI3rdBannerAdDataC8userInfoSSSgvM",
+                "moduleName": "WISDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
           {
             "kind": "Constructor",
             "name": "init",
@@ -14833,6 +15101,124 @@
         "name": "WIAdsRequestData",
         "printedName": "WIAdsRequestData",
         "children": [
+          {
+            "kind": "Var",
+            "name": "userInfo",
+            "printedName": "userInfo",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@WISDK@objc(cs)WIAdsRequestData(py)userInfo",
+            "mangledName": "$s5WISDK16WIAdsRequestDataC8userInfoSSSgvp",
+            "moduleName": "WISDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@WISDK@objc(cs)WIAdsRequestData(im)userInfo",
+                "mangledName": "$s5WISDK16WIAdsRequestDataC8userInfoSSSgvg",
+                "moduleName": "WISDK",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@WISDK@objc(cs)WIAdsRequestData(im)setUserInfo:",
+                "mangledName": "$s5WISDK16WIAdsRequestDataC8userInfoSSSgvs",
+                "moduleName": "WISDK",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:5WISDK16WIAdsRequestDataC8userInfoSSSgvM",
+                "mangledName": "$s5WISDK16WIAdsRequestDataC8userInfoSSSgvM",
+                "moduleName": "WISDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
           {
             "kind": "Constructor",
             "name": "init",
@@ -19648,123 +20034,6 @@
         "printedName": "WIDomainFactory",
         "children": [
           {
-            "kind": "Var",
-            "name": "domainCustom",
-            "printedName": "domainCustom",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.String?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "c:@M@WISDK@objc(cs)WIDomainFactory(py)domainCustom",
-            "mangledName": "$s5WISDK15WIDomainFactoryC12domainCustomSSSgvp",
-            "moduleName": "WISDK",
-            "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
-              "AccessControl",
-              "ObjC"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "Swift.String?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "c:@M@WISDK@objc(cs)WIDomainFactory(im)domainCustom",
-                "mangledName": "$s5WISDK15WIDomainFactoryC12domainCustomSSSgvg",
-                "moduleName": "WISDK",
-                "implicit": true,
-                "declAttributes": [
-                  "ObjC"
-                ],
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "Swift.String?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "c:@M@WISDK@objc(cs)WIDomainFactory(im)setDomainCustom:",
-                "mangledName": "$s5WISDK15WIDomainFactoryC12domainCustomSSSgvs",
-                "moduleName": "WISDK",
-                "implicit": true,
-                "declAttributes": [
-                  "ObjC"
-                ],
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:5WISDK15WIDomainFactoryC12domainCustomSSSgvM",
-                "mangledName": "$s5WISDK15WIDomainFactoryC12domainCustomSSSgvM",
-                "moduleName": "WISDK",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
             "kind": "Function",
             "name": "shared",
             "printedName": "shared()",
@@ -19773,52 +20042,16 @@
                 "kind": "TypeNominal",
                 "name": "WIDomainFactory",
                 "printedName": "WISDK.WIDomainFactory",
-                "usr": "c:@M@WISDK@objc(cs)WIDomainFactory"
+                "usr": "s:5WISDK15WIDomainFactoryC"
               }
             ],
             "declKind": "Func",
-            "usr": "c:@M@WISDK@objc(cs)WIDomainFactory(cm)shared",
+            "usr": "s:5WISDK15WIDomainFactoryC6sharedACyFZ",
             "mangledName": "$s5WISDK15WIDomainFactoryC6sharedACyFZ",
             "moduleName": "WISDK",
             "static": true,
             "declAttributes": [
-              "AccessControl",
-              "ObjC"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "setDomainCustom",
-            "printedName": "setDomainCustom(_:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.String?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:5WISDK15WIDomainFactoryC15setDomainCustomyySSSgF",
-            "mangledName": "$s5WISDK15WIDomainFactoryC15setDomainCustomyySSSgF",
-            "moduleName": "WISDK",
-            "declAttributes": [
-              "AccessControl",
-              "RawDocComment"
+              "AccessControl"
             ],
             "funcSelfKind": "NonMutating"
           },
@@ -19942,79 +20175,25 @@
               }
             ],
             "declKind": "Func",
-            "usr": "c:@M@WISDK@objc(cs)WIDomainFactory(im)getDomainWithEnv:",
+            "usr": "s:5WISDK15WIDomainFactoryC9getDomain3envSSAA13WIEnvironmentO_tF",
             "mangledName": "$s5WISDK15WIDomainFactoryC9getDomain3envSSAA13WIEnvironmentO_tF",
             "moduleName": "WISDK",
-            "objc_name": "getDomainWithEnv:",
             "declAttributes": [
-              "AccessControl",
-              "ObjC"
+              "AccessControl"
             ],
             "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "WIDomainFactory",
-                "printedName": "WISDK.WIDomainFactory",
-                "usr": "c:@M@WISDK@objc(cs)WIDomainFactory"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "c:@M@WISDK@objc(cs)WIDomainFactory(im)init",
-            "mangledName": "$s5WISDK15WIDomainFactoryCACycfc",
-            "moduleName": "WISDK",
-            "overriding": true,
-            "implicit": true,
-            "objc_name": "init",
-            "declAttributes": [
-              "Dynamic",
-              "ObjC",
-              "Override"
-            ],
-            "init_kind": "Designated"
           }
         ],
         "declKind": "Class",
-        "usr": "c:@M@WISDK@objc(cs)WIDomainFactory",
+        "usr": "s:5WISDK15WIDomainFactoryC",
         "mangledName": "$s5WISDK15WIDomainFactoryC",
         "moduleName": "WISDK",
         "isOpen": true,
         "declAttributes": [
-          "AccessControl",
-          "ObjC"
+          "AccessControl"
         ],
-        "superclassUsr": "c:objc(cs)NSObject",
-        "inheritsConvenienceInitializers": true,
-        "superclassNames": [
-          "ObjectiveC.NSObject"
-        ],
+        "hasMissingDesignatedInitializers": true,
         "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
-          },
           {
             "kind": "Conformance",
             "name": "Copyable",
@@ -20024,38 +20203,10 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
             "name": "Escapable",
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
           }
         ]
       },
@@ -20241,34 +20392,6 @@
             "declAttributes": [
               "AccessControl",
               "ObjC"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "setVolume",
-            "printedName": "setVolume(_:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Float",
-                "printedName": "Swift.Float",
-                "usr": "s:Sf"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "c:@M@WISDK@objc(cs)WIWelcomeAdManager(im)setVolume:",
-            "mangledName": "$s5WISDK18WIWelcomeAdManagerC9setVolumeyySfF",
-            "moduleName": "WISDK",
-            "declAttributes": [
-              "AccessControl",
-              "ObjC",
-              "RawDocComment"
             ],
             "funcSelfKind": "NonMutating"
           },
@@ -21295,6 +21418,1558 @@
         ]
       },
       {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "WISDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "WIRewardAdData",
+        "printedName": "WIRewardAdData",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "userInfo",
+            "printedName": "userInfo",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@WISDK@objc(cs)WIRewardAdData(py)userInfo",
+            "mangledName": "$s5WISDK14WIRewardAdDataC8userInfoSSSgvp",
+            "moduleName": "WISDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@WISDK@objc(cs)WIRewardAdData(im)userInfo",
+                "mangledName": "$s5WISDK14WIRewardAdDataC8userInfoSSSgvg",
+                "moduleName": "WISDK",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@WISDK@objc(cs)WIRewardAdData(im)setUserInfo:",
+                "mangledName": "$s5WISDK14WIRewardAdDataC8userInfoSSSgvs",
+                "moduleName": "WISDK",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:5WISDK14WIRewardAdDataC8userInfoSSSgvM",
+                "mangledName": "$s5WISDK14WIRewardAdDataC8userInfoSSSgvM",
+                "moduleName": "WISDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(sessionId:userId:streamId:channelId:contentType:transId:title:category:keyword:age:gender:segments:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "WIRewardAdData",
+                "printedName": "WISDK.WIRewardAdData",
+                "usr": "c:@M@WISDK@objc(cs)WIRewardAdData"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WIContentType",
+                "printedName": "WISDK.WIContentType",
+                "hasDefaultArg": true,
+                "usr": "c:@M@WISDK@E@WIContentType"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "hasDefaultArg": true,
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WIGender",
+                "printedName": "WISDK.WIGender",
+                "hasDefaultArg": true,
+                "usr": "c:@M@WISDK@E@WIGender"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "hasDefaultArg": true,
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@WISDK@objc(cs)WIRewardAdData(im)initWithSessionId:userId:streamId:channelId:contentType:transId:title:category:keyword:age:gender:segments:",
+            "mangledName": "$s5WISDK14WIRewardAdDataC9sessionId04userF006streamF007channelF011contentType05transF05title8category7keyword3age6gender8segmentsACSS_S2SSgApA09WIContentK0OA4PSiAA8WIGenderOSStcfc",
+            "moduleName": "WISDK",
+            "objc_name": "initWithSessionId:userId:streamId:channelId:contentType:transId:title:category:keyword:age:gender:segments:",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "WIRewardAdData",
+                "printedName": "WISDK.WIRewardAdData",
+                "usr": "c:@M@WISDK@objc(cs)WIRewardAdData"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@WISDK@objc(cs)WIRewardAdData(im)init",
+            "mangledName": "$s5WISDK14WIRewardAdDataCACycfc",
+            "moduleName": "WISDK",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@WISDK@objc(cs)WIRewardAdData",
+        "mangledName": "$s5WISDK14WIRewardAdDataC",
+        "moduleName": "WISDK",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "WIRewardAdOrientation",
+        "printedName": "WIRewardAdOrientation",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "current",
+            "printedName": "current",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(WISDK.WIRewardAdOrientation.Type) -> WISDK.WIRewardAdOrientation",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WIRewardAdOrientation",
+                    "printedName": "WISDK.WIRewardAdOrientation",
+                    "usr": "c:@M@WISDK@E@WIRewardAdOrientation"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "WISDK.WIRewardAdOrientation.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "WIRewardAdOrientation",
+                        "printedName": "WISDK.WIRewardAdOrientation",
+                        "usr": "c:@M@WISDK@E@WIRewardAdOrientation"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@WISDK@E@WIRewardAdOrientation@WIRewardAdOrientationCurrent",
+            "mangledName": "$s5WISDK21WIRewardAdOrientationO7currentyA2CmF",
+            "moduleName": "WISDK",
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "fixedbinaryorder": 0
+          },
+          {
+            "kind": "Var",
+            "name": "portrait",
+            "printedName": "portrait",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(WISDK.WIRewardAdOrientation.Type) -> WISDK.WIRewardAdOrientation",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WIRewardAdOrientation",
+                    "printedName": "WISDK.WIRewardAdOrientation",
+                    "usr": "c:@M@WISDK@E@WIRewardAdOrientation"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "WISDK.WIRewardAdOrientation.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "WIRewardAdOrientation",
+                        "printedName": "WISDK.WIRewardAdOrientation",
+                        "usr": "c:@M@WISDK@E@WIRewardAdOrientation"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@WISDK@E@WIRewardAdOrientation@WIRewardAdOrientationPortrait",
+            "mangledName": "$s5WISDK21WIRewardAdOrientationO8portraityA2CmF",
+            "moduleName": "WISDK",
+            "declAttributes": [
+              "ObjC"
+            ],
+            "fixedbinaryorder": 1
+          },
+          {
+            "kind": "Var",
+            "name": "landscape",
+            "printedName": "landscape",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(WISDK.WIRewardAdOrientation.Type) -> WISDK.WIRewardAdOrientation",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WIRewardAdOrientation",
+                    "printedName": "WISDK.WIRewardAdOrientation",
+                    "usr": "c:@M@WISDK@E@WIRewardAdOrientation"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "WISDK.WIRewardAdOrientation.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "WIRewardAdOrientation",
+                        "printedName": "WISDK.WIRewardAdOrientation",
+                        "usr": "c:@M@WISDK@E@WIRewardAdOrientation"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@WISDK@E@WIRewardAdOrientation@WIRewardAdOrientationLandscape",
+            "mangledName": "$s5WISDK21WIRewardAdOrientationO9landscapeyA2CmF",
+            "moduleName": "WISDK",
+            "declAttributes": [
+              "ObjC"
+            ],
+            "fixedbinaryorder": 2
+          },
+          {
+            "kind": "Var",
+            "name": "auto",
+            "printedName": "auto",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(WISDK.WIRewardAdOrientation.Type) -> WISDK.WIRewardAdOrientation",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WIRewardAdOrientation",
+                    "printedName": "WISDK.WIRewardAdOrientation",
+                    "usr": "c:@M@WISDK@E@WIRewardAdOrientation"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "WISDK.WIRewardAdOrientation.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "WIRewardAdOrientation",
+                        "printedName": "WISDK.WIRewardAdOrientation",
+                        "usr": "c:@M@WISDK@E@WIRewardAdOrientation"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@WISDK@E@WIRewardAdOrientation@WIRewardAdOrientationAuto",
+            "mangledName": "$s5WISDK21WIRewardAdOrientationO4autoyA2CmF",
+            "moduleName": "WISDK",
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "fixedbinaryorder": 3
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "WISDK.WIRewardAdOrientation?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WIRewardAdOrientation",
+                    "printedName": "WISDK.WIRewardAdOrientation",
+                    "usr": "c:@M@WISDK@E@WIRewardAdOrientation"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:5WISDK21WIRewardAdOrientationO8rawValueACSgSi_tcfc",
+            "mangledName": "$s5WISDK21WIRewardAdOrientationO8rawValueACSgSi_tcfc",
+            "moduleName": "WISDK",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:5WISDK21WIRewardAdOrientationO8rawValueSivp",
+            "mangledName": "$s5WISDK21WIRewardAdOrientationO8rawValueSivp",
+            "moduleName": "WISDK",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:5WISDK21WIRewardAdOrientationO8rawValueSivg",
+                "mangledName": "$s5WISDK21WIRewardAdOrientationO8rawValueSivg",
+                "moduleName": "WISDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "c:@M@WISDK@E@WIRewardAdOrientation",
+        "mangledName": "$s5WISDK21WIRewardAdOrientationO",
+        "moduleName": "WISDK",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "enumRawTypeName": "Int",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "WISDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "WIRewardAdDelegate",
+        "printedName": "WIRewardAdDelegate",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "onRewardAdsDisplay",
+            "printedName": "onRewardAdsDisplay()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@WISDK@objc(pl)WIRewardAdDelegate(im)onRewardAdsDisplay",
+            "mangledName": "$s5WISDK18WIRewardAdDelegateP18onRewardAdsDisplayyyF",
+            "moduleName": "WISDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : WISDK.WIRewardAdDelegate>",
+            "sugared_genericSig": "<Self where Self : WISDK.WIRewardAdDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onRewardNoAds",
+            "printedName": "onRewardNoAds()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@WISDK@objc(pl)WIRewardAdDelegate(im)onRewardNoAds",
+            "mangledName": "$s5WISDK18WIRewardAdDelegateP13onRewardNoAdsyyF",
+            "moduleName": "WISDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : WISDK.WIRewardAdDelegate>",
+            "sugared_genericSig": "<Self where Self : WISDK.WIRewardAdDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onRewardAdImpression",
+            "printedName": "onRewardAdImpression(index:campaignId:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int64",
+                "printedName": "Swift.Int64",
+                "usr": "s:s5Int64V"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@WISDK@objc(pl)WIRewardAdDelegate(im)onRewardAdImpressionWithIndex:campaignId:",
+            "mangledName": "$s5WISDK18WIRewardAdDelegateP08onRewardC10Impression5index10campaignIdySi_s5Int64VtF",
+            "moduleName": "WISDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : WISDK.WIRewardAdDelegate>",
+            "sugared_genericSig": "<Self where Self : WISDK.WIRewardAdDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onRewardAdComplete",
+            "printedName": "onRewardAdComplete(index:campaignId:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int64",
+                "printedName": "Swift.Int64",
+                "usr": "s:s5Int64V"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@WISDK@objc(pl)WIRewardAdDelegate(im)onRewardAdCompleteWithIndex:campaignId:",
+            "mangledName": "$s5WISDK18WIRewardAdDelegateP08onRewardC8Complete5index10campaignIdySi_s5Int64VtF",
+            "moduleName": "WISDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : WISDK.WIRewardAdDelegate>",
+            "sugared_genericSig": "<Self where Self : WISDK.WIRewardAdDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onRewardAdClick",
+            "printedName": "onRewardAdClick(index:campaignId:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int64",
+                "printedName": "Swift.Int64",
+                "usr": "s:s5Int64V"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@WISDK@objc(pl)WIRewardAdDelegate(im)onRewardAdClickWithIndex:campaignId:",
+            "mangledName": "$s5WISDK18WIRewardAdDelegateP08onRewardC5Click5index10campaignIdySi_s5Int64VtF",
+            "moduleName": "WISDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : WISDK.WIRewardAdDelegate>",
+            "sugared_genericSig": "<Self where Self : WISDK.WIRewardAdDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onRewardSkipAvailable",
+            "printedName": "onRewardSkipAvailable()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@WISDK@objc(pl)WIRewardAdDelegate(im)onRewardSkipAvailable",
+            "mangledName": "$s5WISDK18WIRewardAdDelegateP21onRewardSkipAvailableyyF",
+            "moduleName": "WISDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : WISDK.WIRewardAdDelegate>",
+            "sugared_genericSig": "<Self where Self : WISDK.WIRewardAdDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onRewardAdsError",
+            "printedName": "onRewardAdsError()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@WISDK@objc(pl)WIRewardAdDelegate(im)onRewardAdsError",
+            "mangledName": "$s5WISDK18WIRewardAdDelegateP16onRewardAdsErroryyF",
+            "moduleName": "WISDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : WISDK.WIRewardAdDelegate>",
+            "sugared_genericSig": "<Self where Self : WISDK.WIRewardAdDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onRewardResult",
+            "printedName": "onRewardResult(rewarded:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@WISDK@objc(pl)WIRewardAdDelegate(im)onRewardResultWithRewarded:",
+            "mangledName": "$s5WISDK18WIRewardAdDelegateP14onRewardResult8rewardedySb_tF",
+            "moduleName": "WISDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : WISDK.WIRewardAdDelegate>",
+            "sugared_genericSig": "<Self where Self : WISDK.WIRewardAdDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onRewardAdsDismiss",
+            "printedName": "onRewardAdsDismiss()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@WISDK@objc(pl)WIRewardAdDelegate(im)onRewardAdsDismiss",
+            "mangledName": "$s5WISDK18WIRewardAdDelegateP18onRewardAdsDismissyyF",
+            "moduleName": "WISDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : WISDK.WIRewardAdDelegate>",
+            "sugared_genericSig": "<Self where Self : WISDK.WIRewardAdDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "c:@M@WISDK@objc(pl)WIRewardAdDelegate",
+        "mangledName": "$s5WISDK18WIRewardAdDelegateP",
+        "moduleName": "WISDK",
+        "genericSig": "<τ_0_0 : AnyObject>",
+        "sugared_genericSig": "<Self : AnyObject>",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "WISDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "WISDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "AVFoundation",
+        "printedName": "AVFoundation",
+        "declKind": "Import",
+        "moduleName": "WISDK"
+      },
+      {
+        "kind": "Import",
+        "name": "GoogleInteractiveMediaAds",
+        "printedName": "GoogleInteractiveMediaAds",
+        "declKind": "Import",
+        "moduleName": "WISDK"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "WISDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "WISDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "GoogleInteractiveMediaAds",
+        "printedName": "GoogleInteractiveMediaAds",
+        "declKind": "Import",
+        "moduleName": "WISDK"
+      },
+      {
+        "kind": "Import",
+        "name": "TokenGenerator",
+        "printedName": "TokenGenerator",
+        "declKind": "Import",
+        "moduleName": "WISDK"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "WIRewardAdManager",
+        "printedName": "WIRewardAdManager",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "shared",
+            "printedName": "shared()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "WIRewardAdManager",
+                "printedName": "WISDK.WIRewardAdManager",
+                "usr": "c:@M@WISDK@objc(cs)WIRewardAdManager"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@WISDK@objc(cs)WIRewardAdManager(cm)shared",
+            "mangledName": "$s5WISDK17WIRewardAdManagerC6sharedACyFZ",
+            "moduleName": "WISDK",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "isPresentingPlayer",
+            "printedName": "isPresentingPlayer",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@WISDK@objc(cs)WIRewardAdManager(py)isPresentingPlayer",
+            "mangledName": "$s5WISDK17WIRewardAdManagerC18isPresentingPlayerSbvp",
+            "moduleName": "WISDK",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@WISDK@objc(cs)WIRewardAdManager(im)isPresentingPlayer",
+                "mangledName": "$s5WISDK17WIRewardAdManagerC18isPresentingPlayerSbvg",
+                "moduleName": "WISDK",
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "initReward",
+            "printedName": "initReward(accountId:env:vastLoadTimeout:loadVideoTimeout:bufferingVideoTimeout:bitrate:logLevel:rewardSeconds:showSkipButton:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WIEnvironment",
+                "printedName": "WISDK.WIEnvironment",
+                "usr": "c:@M@WISDK@E@WIEnvironment"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "hasDefaultArg": true,
+                "usr": "s:Sf"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "hasDefaultArg": true,
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "hasDefaultArg": true,
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "hasDefaultArg": true,
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WILevelLog",
+                "printedName": "WISDK.WILevelLog",
+                "hasDefaultArg": true,
+                "usr": "c:@M@WISDK@E@WILevelLog"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "hasDefaultArg": true,
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@WISDK@objc(cs)WIRewardAdManager(im)initRewardWithAccountId:env:vastLoadTimeout:loadVideoTimeout:bufferingVideoTimeout:bitrate:logLevel:rewardSeconds:showSkipButton:",
+            "mangledName": "$s5WISDK17WIRewardAdManagerC10initReward9accountId3env15vastLoadTimeout09loadVideoL009bufferingnL07bitrate8logLevel13rewardSeconds14showSkipButtonySi_AA13WIEnvironmentOSfS2dSiAA10WILevelLogOSiSbtF",
+            "moduleName": "WISDK",
+            "objc_name": "initRewardWithAccountId:env:vastLoadTimeout:loadVideoTimeout:bufferingVideoTimeout:bitrate:logLevel:rewardSeconds:showSkipButton:",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "present",
+            "printedName": "present(from:requestData:delegate:orientation:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewController",
+                "printedName": "UIKit.UIViewController",
+                "usr": "c:objc(cs)UIViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WIRewardAdData",
+                "printedName": "WISDK.WIRewardAdData",
+                "usr": "c:@M@WISDK@objc(cs)WIRewardAdData"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any WISDK.WIRewardAdDelegate)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WIRewardAdDelegate",
+                    "printedName": "any WISDK.WIRewardAdDelegate",
+                    "usr": "c:@M@WISDK@objc(pl)WIRewardAdDelegate"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WIRewardAdOrientation",
+                "printedName": "WISDK.WIRewardAdOrientation",
+                "hasDefaultArg": true,
+                "usr": "c:@M@WISDK@E@WIRewardAdOrientation"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@WISDK@objc(cs)WIRewardAdManager(im)presentFrom:requestData:delegate:orientation:",
+            "mangledName": "$s5WISDK17WIRewardAdManagerC7present4from11requestData8delegate11orientationySo16UIViewControllerC_AA0bcH0CAA0bC8Delegate_pSgAA0bC11OrientationOtF",
+            "moduleName": "WISDK",
+            "objc_name": "presentFrom:requestData:delegate:orientation:",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "requestAds",
+            "printedName": "requestAds(requestData:container:viewController:delegate:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WIRewardAdData",
+                "printedName": "WISDK.WIRewardAdData",
+                "usr": "c:@M@WISDK@objc(cs)WIRewardAdData"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIView",
+                "printedName": "UIKit.UIView",
+                "usr": "c:objc(cs)UIView"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewController",
+                "printedName": "UIKit.UIViewController",
+                "usr": "c:objc(cs)UIViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any WISDK.WIRewardAdDelegate)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WIRewardAdDelegate",
+                    "printedName": "any WISDK.WIRewardAdDelegate",
+                    "usr": "c:@M@WISDK@objc(pl)WIRewardAdDelegate"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@WISDK@objc(cs)WIRewardAdManager(im)requestAdsWithRequestData:container:viewController:delegate:",
+            "mangledName": "$s5WISDK17WIRewardAdManagerC10requestAds0E4Data9container14viewController8delegateyAA0bcG0C_So6UIViewCSo0lJ0CAA0bC8Delegate_pSgtF",
+            "moduleName": "WISDK",
+            "objc_name": "requestAdsWithRequestData:container:viewController:delegate:",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "pause",
+            "printedName": "pause()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@WISDK@objc(cs)WIRewardAdManager(im)pause",
+            "mangledName": "$s5WISDK17WIRewardAdManagerC5pauseyyF",
+            "moduleName": "WISDK",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "resume",
+            "printedName": "resume()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@WISDK@objc(cs)WIRewardAdManager(im)resume",
+            "mangledName": "$s5WISDK17WIRewardAdManagerC6resumeyyF",
+            "moduleName": "WISDK",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "skip",
+            "printedName": "skip()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@WISDK@objc(cs)WIRewardAdManager(im)skip",
+            "mangledName": "$s5WISDK17WIRewardAdManagerC4skipSbyF",
+            "moduleName": "WISDK",
+            "declAttributes": [
+              "AccessControl",
+              "DiscardableResult",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "destroy",
+            "printedName": "destroy()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@WISDK@objc(cs)WIRewardAdManager(im)destroy",
+            "mangledName": "$s5WISDK17WIRewardAdManagerC7destroyyyF",
+            "moduleName": "WISDK",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "WIRewardAdManager",
+                "printedName": "WISDK.WIRewardAdManager",
+                "usr": "c:@M@WISDK@objc(cs)WIRewardAdManager"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@WISDK@objc(cs)WIRewardAdManager(im)init",
+            "mangledName": "$s5WISDK17WIRewardAdManagerCACycfc",
+            "moduleName": "WISDK",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@WISDK@objc(cs)WIRewardAdManager",
+        "mangledName": "$s5WISDK17WIRewardAdManagerC",
+        "moduleName": "WISDK",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "WISDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
         "kind": "TypeDecl",
         "name": "UICollectionView",
         "printedName": "UICollectionView",
@@ -21482,14 +23157,14 @@
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/3rdbannerad\/WI3rdBannerAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 4944,
+      "offset": 5078,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/3rdbannerad\/WI3rdBannerAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 5858,
+      "offset": 5992,
       "length": 2,
       "value": "10"
     },
@@ -23238,50 +24913,43 @@
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/instream\/WIAdsInStreamManager.swift",
-      "kind": "FloatLiteral",
-      "offset": 2733,
-      "length": 3,
-      "value": "1.0"
-    },
-    {
-      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/instream\/WIAdsInStreamManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 2838,
+      "offset": 2806,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/instream\/WIAdsInStreamManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 2875,
+      "offset": 2843,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/instream\/WIAdsInStreamManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 2917,
+      "offset": 2885,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/instream\/WIAdsInStreamManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 2936,
+      "offset": 2904,
       "length": 4,
       "value": "2500"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/instream\/WIAdsInStreamManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 3000,
+      "offset": 2968,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/instream\/WIAdsInStreamManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 3027,
+      "offset": 2995,
       "length": 1,
       "value": "6"
     },
@@ -23414,35 +25082,35 @@
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/adbanner\/WIAdBannerRequest.swift",
       "kind": "IntegerLiteral",
-      "offset": 1314,
+      "offset": 1526,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/adbanner\/WIAdBannerRequest.swift",
       "kind": "IntegerLiteral",
-      "offset": 1487,
+      "offset": 1699,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/adbanner\/WIAdBannerRequest.swift",
       "kind": "IntegerLiteral",
-      "offset": 1551,
+      "offset": 1763,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/adbanner\/WIAdBannerRequest.swift",
       "kind": "IntegerLiteral",
-      "offset": 1555,
+      "offset": 1767,
       "length": 2,
       "value": "60"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/adbanner\/WIAdBannerRequest.swift",
       "kind": "BooleanLiteral",
-      "offset": 4549,
+      "offset": 4761,
       "length": 5,
       "value": "false"
     },
@@ -23552,34 +25220,6 @@
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIPlayedMediaTracker.swift",
-      "kind": "FloatLiteral",
-      "offset": 649,
-      "length": 3,
-      "value": "2.0"
-    },
-    {
-      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIPlayedMediaTracker.swift",
-      "kind": "BooleanLiteral",
-      "offset": 715,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIPlayedMediaTracker.swift",
-      "kind": "IntegerLiteral",
-      "offset": 764,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIPlayedMediaTracker.swift",
-      "kind": "StringLiteral",
-      "offset": 788,
-      "length": 2,
-      "value": "\"\""
-    },
-    {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/common\/WIEnvironment.swift",
       "kind": "IntegerLiteral",
       "offset": 173,
@@ -23599,13 +25239,6 @@
       "offset": 205,
       "length": 19,
       "value": "3"
-    },
-    {
-      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/common\/WIEnvironment.swift",
-      "kind": "IntegerLiteral",
-      "offset": 226,
-      "length": 6,
-      "value": "4"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WI3rdWelcomeBannerAdWebView.swift",
@@ -23932,14 +25565,14 @@
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/3rdbannerad\/WI3rdBannerAdData.swift",
       "kind": "IntegerLiteral",
-      "offset": 1206,
+      "offset": 1418,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/3rdbannerad\/WI3rdBannerAdData.swift",
       "kind": "IntegerLiteral",
-      "offset": 1210,
+      "offset": 1422,
       "length": 2,
       "value": "60"
     },
@@ -24127,92 +25760,85 @@
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIComboWelcomeAdView.swift",
-      "kind": "FloatLiteral",
-      "offset": 1799,
-      "length": 3,
-      "value": "1.0"
-    },
-    {
-      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIComboWelcomeAdView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1860,
+      "offset": 1824,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIComboWelcomeAdView.swift",
       "kind": "BooleanLiteral",
-      "offset": 2197,
+      "offset": 2161,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIComboWelcomeAdView.swift",
       "kind": "BooleanLiteral",
-      "offset": 2239,
+      "offset": 2203,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIComboWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2318,
+      "offset": 2282,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIComboWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2321,
+      "offset": 2285,
       "length": 1,
       "value": "9"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIComboWelcomeAdView.swift",
       "kind": "StringLiteral",
-      "offset": 2507,
+      "offset": 2471,
       "length": 7,
       "value": "\"Check\""
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIComboWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 6633,
+      "offset": 6597,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIComboWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 6670,
+      "offset": 6634,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIComboWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 6712,
+      "offset": 6676,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIComboWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 6731,
+      "offset": 6695,
       "length": 4,
       "value": "2500"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIComboWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 6757,
+      "offset": 6721,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIComboWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 23413,
+      "offset": 23220,
       "length": 1,
       "value": "6"
     },
@@ -24547,64 +26173,57 @@
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIVastWelcomeAdView.swift",
-      "kind": "FloatLiteral",
-      "offset": 1819,
-      "length": 3,
-      "value": "1.0"
-    },
-    {
-      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIVastWelcomeAdView.swift",
       "kind": "BooleanLiteral",
-      "offset": 2154,
+      "offset": 2118,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIVastWelcomeAdView.swift",
       "kind": "BooleanLiteral",
-      "offset": 2196,
+      "offset": 2160,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIVastWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2666,
+      "offset": 2630,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIVastWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2703,
+      "offset": 2667,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIVastWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2745,
+      "offset": 2709,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIVastWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2764,
+      "offset": 2728,
       "length": 4,
       "value": "2500"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIVastWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2790,
+      "offset": 2754,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/view\/WIVastWelcomeAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 18517,
+      "offset": 18324,
       "length": 1,
       "value": "7"
     },
@@ -24701,148 +26320,141 @@
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
-      "kind": "FloatLiteral",
-      "offset": 892,
-      "length": 3,
-      "value": "1.0"
-    },
-    {
-      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 1315,
+      "offset": 1279,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 1352,
+      "offset": 1316,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 1394,
+      "offset": 1358,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 1413,
+      "offset": 1377,
       "length": 4,
       "value": "2500"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 1439,
+      "offset": 1403,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 8958,
+      "offset": 9057,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 10150,
+      "offset": 10249,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 10187,
+      "offset": 10286,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 10229,
+      "offset": 10328,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 10248,
+      "offset": 10347,
       "length": 4,
       "value": "2500"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 10274,
+      "offset": 10373,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 11857,
+      "offset": 11920,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 11894,
+      "offset": 11957,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 11936,
+      "offset": 11999,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 11955,
+      "offset": 12018,
       "length": 4,
       "value": "2500"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 11981,
+      "offset": 12044,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 13560,
+      "offset": 13586,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 13592,
+      "offset": 13618,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 14429,
+      "offset": 14455,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/welcomead\/WIWelcomeAdManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 14461,
+      "offset": 14487,
       "length": 1,
       "value": "6"
     },
@@ -25052,14 +26664,7 @@
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportAdMetadata.swift",
       "kind": "StringLiteral",
-      "offset": 444,
-      "length": 2,
-      "value": "\"\""
-    },
-    {
-      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportAdMetadata.swift",
-      "kind": "StringLiteral",
-      "offset": 870,
+      "offset": 513,
       "length": 2,
       "value": "\"\""
     },
@@ -25549,546 +27154,546 @@
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 6980,
+      "offset": 7265,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 7035,
+      "offset": 7320,
       "length": 4,
       "value": "0x3A"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "FloatLiteral",
-      "offset": 7040,
+      "offset": 7325,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 7054,
+      "offset": 7339,
       "length": 4,
       "value": "0x3A"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "FloatLiteral",
-      "offset": 7059,
+      "offset": 7344,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 7072,
+      "offset": 7357,
       "length": 4,
       "value": "0x3C"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "FloatLiteral",
-      "offset": 7077,
+      "offset": 7362,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 7091,
+      "offset": 7376,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "FloatLiteral",
-      "offset": 7153,
+      "offset": 7438,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 7169,
+      "offset": 7454,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 7397,
+      "offset": 7682,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 7512,
+      "offset": 7797,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "FloatLiteral",
-      "offset": 7594,
+      "offset": 7879,
       "length": 3,
       "value": "1.5"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 7648,
+      "offset": 7933,
       "length": 4,
       "value": "0x8E"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "FloatLiteral",
-      "offset": 7653,
+      "offset": 7938,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 7667,
+      "offset": 7952,
       "length": 4,
       "value": "0x8E"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "FloatLiteral",
-      "offset": 7672,
+      "offset": 7957,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 7685,
+      "offset": 7970,
       "length": 4,
       "value": "0x93"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "FloatLiteral",
-      "offset": 7690,
+      "offset": 7975,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 7704,
+      "offset": 7989,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 7753,
+      "offset": 8038,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 8020,
+      "offset": 8305,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 8113,
+      "offset": 8398,
       "length": 2,
       "value": "14"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 8156,
+      "offset": 8441,
       "length": 4,
       "value": "0xE0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "FloatLiteral",
-      "offset": 8161,
+      "offset": 8446,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 8175,
+      "offset": 8460,
       "length": 4,
       "value": "0xE0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "FloatLiteral",
-      "offset": 8180,
+      "offset": 8465,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 8193,
+      "offset": 8478,
       "length": 4,
       "value": "0xE0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "FloatLiteral",
-      "offset": 8198,
+      "offset": 8483,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 8212,
+      "offset": 8497,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 8245,
+      "offset": 8530,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 8289,
+      "offset": 8574,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 8652,
+      "offset": 8937,
       "length": 2,
       "value": "48"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 8748,
+      "offset": 9033,
       "length": 2,
       "value": "20"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 8895,
+      "offset": 9180,
       "length": 2,
       "value": "20"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 8962,
+      "offset": 9247,
       "length": 2,
       "value": "20"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 9055,
+      "offset": 9340,
       "length": 2,
       "value": "12"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 9149,
+      "offset": 9434,
       "length": 3,
       "value": "-20"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 9234,
+      "offset": 9519,
       "length": 2,
       "value": "12"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 9324,
+      "offset": 9609,
       "length": 3,
       "value": "-12"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 9776,
+      "offset": 10061,
       "length": 5,
       "value": "\"✓\""
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 9916,
+      "offset": 10201,
       "length": 2,
       "value": "13"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 10091,
+      "offset": 10376,
       "length": 4,
       "value": "0x8E"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "FloatLiteral",
-      "offset": 10096,
+      "offset": 10381,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 10110,
+      "offset": 10395,
       "length": 4,
       "value": "0x8E"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "FloatLiteral",
-      "offset": 10115,
+      "offset": 10400,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 10128,
+      "offset": 10413,
       "length": 4,
       "value": "0x93"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "FloatLiteral",
-      "offset": 10133,
+      "offset": 10418,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 10147,
+      "offset": 10432,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 10186,
+      "offset": 10471,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 12364,
-      "length": 99,
-      "value": "\"Gửi báo cáo thành công! Cảm ơn bạn đã góp ý giúp TV360 cải thiện dịch vụ.\""
+      "offset": 12649,
+      "length": 67,
+      "value": "\"Gửi báo cáo thành công. Cảm ơn phản hồi của bạn!\""
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 12640,
+      "offset": 12893,
       "length": 4,
       "value": "0x1C"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "FloatLiteral",
-      "offset": 12645,
+      "offset": 12898,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 12659,
+      "offset": 12912,
       "length": 4,
       "value": "0x1C"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "FloatLiteral",
-      "offset": 12664,
+      "offset": 12917,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 12677,
+      "offset": 12930,
       "length": 4,
       "value": "0x1E"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "FloatLiteral",
-      "offset": 12682,
+      "offset": 12935,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "FloatLiteral",
-      "offset": 12696,
+      "offset": 12949,
       "length": 4,
       "value": "0.95"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 12764,
+      "offset": 13017,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 12882,
+      "offset": 13135,
       "length": 2,
       "value": "13"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 12949,
+      "offset": 13202,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 13009,
+      "offset": 13262,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 13170,
+      "offset": 13423,
       "length": 2,
       "value": "14"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 13262,
+      "offset": 13515,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 13356,
+      "offset": 13609,
       "length": 3,
       "value": "-16"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 13447,
+      "offset": 13700,
       "length": 3,
       "value": "-14"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 13904,
+      "offset": 14157,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 13910,
+      "offset": 14163,
       "length": 3,
       "value": "100"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 13941,
+      "offset": 14194,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "FloatLiteral",
-      "offset": 13981,
+      "offset": 14234,
       "length": 3,
       "value": "0.3"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 13993,
+      "offset": 14246,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 14096,
+      "offset": 14349,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "FloatLiteral",
-      "offset": 14201,
+      "offset": 14454,
       "length": 3,
       "value": "3.5"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "FloatLiteral",
-      "offset": 14249,
+      "offset": 14502,
       "length": 3,
       "value": "0.3"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 14261,
+      "offset": 14514,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 14371,
+      "offset": 14624,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 14377,
+      "offset": 14630,
       "length": 3,
       "value": "100"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportBottomSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 14416,
+      "offset": 14669,
       "length": 1,
       "value": "0"
     },
@@ -26119,6 +27724,328 @@
       "offset": 996,
       "length": 5,
       "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdData.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1153,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdData.swift",
+      "kind": "StringLiteral",
+      "offset": 1225,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdData.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2011,
+      "length": 8,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdData.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2029,
+      "length": 9,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdData.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2120,
+      "length": 4,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardVmap.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1199,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardVmap.swift",
+      "kind": "StringLiteral",
+      "offset": 1268,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardVmap.swift",
+      "kind": "Dictionary",
+      "offset": 1669,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2557,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2927,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2964,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2999,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3028,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3059,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3096,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3238,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3307,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3358,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3409,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3556,
+      "length": 2,
+      "value": "-1"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdView.swift",
+      "kind": "StringLiteral",
+      "offset": 3589,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdView.swift",
+      "kind": "StringLiteral",
+      "offset": 3624,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdView.swift",
+      "kind": "Array",
+      "offset": 3673,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4560,
+      "length": 2,
+      "value": "12"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdView.swift",
+      "kind": "FloatLiteral",
+      "offset": 26549,
+      "length": 3,
+      "value": "3.0"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4293,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4807,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4854,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 5391,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 5461,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdManager.swift",
+      "kind": "StringLiteral",
+      "offset": 881,
+      "length": 4,
+      "value": "\"-1\""
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 989,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1041,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1098,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1132,
+      "length": 4,
+      "value": "2500"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1174,
+      "length": 2,
+      "value": "30"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1216,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1251,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1580,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2349,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2386,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2428,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2447,
+      "length": 4,
+      "value": "2500"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2514,
+      "length": 2,
+      "value": "30"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2541,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/common\/WIUserInfoParam.swift",
+      "kind": "StringLiteral",
+      "offset": 317,
+      "length": 10,
+      "value": "\"userInfo\""
     }
   ]
 }

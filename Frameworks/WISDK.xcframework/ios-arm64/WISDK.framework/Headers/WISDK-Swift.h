@@ -392,6 +392,9 @@ SWIFT_ENUM_FWD_DECL(NSInteger, WIGender)
 SWIFT_ENUM_FWD_DECL(NSInteger, WI3rdBannerAdSize)
 SWIFT_CLASS("_TtC5WISDK17WI3rdBannerAdData")
 @interface WI3rdBannerAdData : NSObject
+/// Encrypted user string from the host app, forwarded untouched to the Ads Server for
+/// reconciliation. Leave nil when the app has none. Never logged by the SDK.
+@property (nonatomic, copy) NSString * _Nullable userInfo;
 - (nonnull instancetype)initWithPosition:(NSString * _Nonnull)position accountId:(NSString * _Nullable)accountId env:(enum WIEnvironment)env channelId:(NSString * _Nullable)channelId streamId:(NSString * _Nullable)streamId transId:(NSString * _Nullable)transId contentType:(enum WIContentType)contentType title:(NSString * _Nullable)title category:(NSString * _Nullable)category keyword:(NSString * _Nullable)keyword age:(NSInteger)age gender:(enum WIGender)gender adSize:(enum WI3rdBannerAdSize)adSize userId:(NSString * _Nullable)userId userImpressionLimit:(NSInteger)userImpressionLimit adPendingTime:(NSInteger)adPendingTime segments:(NSString * _Nullable)segments padding:(UIEdgeInsets)padding cacheTimeSec:(NSInteger)cacheTimeSec OBJC_DESIGNATED_INITIALIZER;
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
@@ -550,6 +553,9 @@ typedef SWIFT_ENUM(NSInteger, WIAdBannerPosition, open) {
 /// backend never serves a variant the app has nowhere to put.
 SWIFT_CLASS("_TtC5WISDK17WIAdBannerRequest")
 @interface WIAdBannerRequest : NSObject
+/// Encrypted user string from the host app, forwarded untouched to the Ads Server for
+/// reconciliation. Leave nil when the app has none. Never logged by the SDK.
+@property (nonatomic, copy) NSString * _Nullable userInfo;
 /// Objective-C entry point. An array of <code>@objc</code> enums does not bridge, so the
 /// variants arrive as <code>NSNumber</code>s (see <code>WIAdBannerSize.allSupportedValues</code>).
 - (nonnull instancetype)initWithPosition:(NSString * _Nonnull)position accountId:(NSString * _Nullable)accountId env:(enum WIEnvironment)env channelId:(NSString * _Nullable)channelId streamId:(NSString * _Nullable)streamId transId:(NSString * _Nullable)transId contentType:(enum WIContentType)contentType title:(NSString * _Nullable)title category:(NSString * _Nullable)category keyword:(NSString * _Nullable)keyword age:(NSInteger)age gender:(enum WIGender)gender validAdSizeValues:(NSArray<NSNumber *> * _Nonnull)validAdSizeValues userId:(NSString * _Nullable)userId userImpressionLimit:(NSInteger)userImpressionLimit segments:(NSString * _Nullable)segments cacheTimeSec:(NSInteger)cacheTimeSec;
@@ -678,8 +684,6 @@ SWIFT_CLASS("_TtC5WISDK20WIAdsInStreamManager")
 - (void)contentComplete;
 - (void)movedToBackground;
 - (void)resume;
-/// Sets the video ad playback volume, clamped to [0.0, 1.0] (relative to device volume).
-- (void)setVolume:(float)volume;
 - (void)skip;
 - (void)discardAdBreak;
 - (void)destroy;
@@ -688,6 +692,9 @@ SWIFT_CLASS("_TtC5WISDK20WIAdsInStreamManager")
 
 SWIFT_CLASS("_TtC5WISDK16WIAdsRequestData")
 @interface WIAdsRequestData : NSObject
+/// Encrypted user string from the host app, forwarded untouched to the Ads Server for
+/// reconciliation. Leave nil when the app has none. Never logged by the SDK.
+@property (nonatomic, copy) NSString * _Nullable userInfo;
 - (nonnull instancetype)initWithChannelId:(NSString * _Nullable)channelId streamId:(NSString * _Nullable)streamId transId:(NSString * _Nullable)transId contentType:(enum WIContentType)contentType title:(NSString * _Nullable)title category:(NSString * _Nullable)category keyword:(NSString * _Nullable)keyword age:(NSInteger)age gender:(enum WIGender)gender userId:(NSString * _Nonnull)userId userImpressionLimit:(NSInteger)userImpressionLimit adPendingTime:(NSInteger)adPendingTime segments:(NSString * _Nonnull)segments OBJC_DESIGNATED_INITIALIZER;
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
@@ -716,20 +723,11 @@ typedef SWIFT_ENUM(NSInteger, WIContentType, open) {
   WIContentTypeSHORT_VOD = 3,
 };
 
-SWIFT_CLASS("_TtC5WISDK15WIDomainFactory")
-@interface WIDomainFactory : NSObject
-@property (nonatomic, copy) NSString * _Nullable domainCustom;
-+ (WIDomainFactory * _Nonnull)shared SWIFT_WARN_UNUSED_RESULT;
-- (NSString * _Nonnull)getDomainWithEnv:(enum WIEnvironment)env SWIFT_WARN_UNUSED_RESULT;
-- (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
-@end
-
 typedef SWIFT_ENUM(NSInteger, WIEnvironment, open) {
   WIEnvironmentSANDBOX = 0,
   WIEnvironmentPRODUCTION = 1,
   WIEnvironmentVIETTEL_PRODUCTION = 2,
   WIEnvironmentWIINVENT_PRODUCTION = 3,
-  WIEnvironmentCUSTOM = 4,
 };
 
 SWIFT_CLASS("_TtC5WISDK10WIGameData")
@@ -885,6 +883,104 @@ SWIFT_CLASS("_TtC5WISDK18WIReportAdMetadata")
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
 @end
 
+/// Request data for one Reward Ads session.
+/// <code>sessionId</code> is issued by the host backend for every reward attempt. The SDK forwards it
+/// untouched and never writes it to logs.
+SWIFT_CLASS("_TtC5WISDK14WIRewardAdData")
+@interface WIRewardAdData : NSObject
+/// Encrypted user string from the host app, forwarded untouched to the Ads Server for
+/// reconciliation. Leave nil when the app has none. Never logged by the SDK.
+@property (nonatomic, copy) NSString * _Nullable userInfo;
+- (nonnull instancetype)initWithSessionId:(NSString * _Nonnull)sessionId userId:(NSString * _Nonnull)userId streamId:(NSString * _Nullable)streamId channelId:(NSString * _Nullable)channelId contentType:(enum WIContentType)contentType transId:(NSString * _Nullable)transId title:(NSString * _Nullable)title category:(NSString * _Nullable)category keyword:(NSString * _Nullable)keyword age:(NSInteger)age gender:(enum WIGender)gender segments:(NSString * _Nonnull)segments OBJC_DESIGNATED_INITIALIZER;
+- (nonnull instancetype)init SWIFT_UNAVAILABLE;
++ (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
+@end
+
+/// Callbacks of one Reward Ads session. All callbacks arrive on the main thread.
+/// A session ends in exactly one of two ways:
+/// <ul>
+///   <li>
+///     <code>onRewardNoAds()</code> — nothing was ever shown (no campaign, invalid request, load failure).
+///   </li>
+///   <li>
+///     <code>onRewardResult(rewarded:)</code> followed by <code>onRewardAdsDismiss()</code> — ads were shown.
+///   </li>
+/// </ul>
+SWIFT_PROTOCOL("_TtP5WISDK18WIRewardAdDelegate_")
+@protocol WIRewardAdDelegate
+/// The first TVC is on screen.
+- (void)onRewardAdsDisplay;
+/// Nothing to show. The player was never displayed.
+- (void)onRewardNoAds;
+/// A TVC started playing. <code>index</code> is its 0-based position in the session.
+- (void)onRewardAdImpressionWithIndex:(NSInteger)index campaignId:(int64_t)campaignId;
+/// A TVC played to its end.
+- (void)onRewardAdCompleteWithIndex:(NSInteger)index campaignId:(int64_t)campaignId;
+/// The user opened the advertiser link (“Tìm hiểu thêm”).
+- (void)onRewardAdClickWithIndex:(NSInteger)index campaignId:(int64_t)campaignId;
+/// The user has watched enough to leave with the reward; the skip button is now available.
+- (void)onRewardSkipAvailable;
+/// Playback failed after the player was displayed. <code>onRewardResult</code> follows.
+- (void)onRewardAdsError;
+/// The session is over. <code>rewarded == true</code> means the view was valid and the SDK has
+/// reported it to the Ads Server; the host should now send its Reward request.
+- (void)onRewardResultWithRewarded:(BOOL)rewarded;
+/// The reward player has been removed from screen.
+- (void)onRewardAdsDismiss;
+@end
+
+SWIFT_ENUM_FWD_DECL(NSInteger, WIRewardAdOrientation)
+/// Reward Ads: the user chooses to watch a list of TVCs in exchange for a benefit granted by
+/// the host app. The SDK plays the list, draws the player UI and reports a valid view to the
+/// Ads Server; granting the benefit stays with the host backend.
+/// \code
+/// WIRewardAdManager.shared().initReward(accountId: 14, env: .SANDBOX)
+/// WIRewardAdManager.shared().present(from: self, requestData: data, delegate: self)
+///
+/// \endcode
+SWIFT_CLASS("_TtC5WISDK17WIRewardAdManager")
+@interface WIRewardAdManager : NSObject
++ (WIRewardAdManager * _Nonnull)shared SWIFT_WARN_UNUSED_RESULT;
+/// <code>true</code> while the full-screen reward player opened by <code>present(from:)</code> is on screen.
+/// An app that limits orientations in <code>application(_:supportedInterfaceOrientationsFor:)</code>
+/// must allow landscape while this is <code>true</code> for a landscape reward player to work.
+@property (nonatomic, readonly) BOOL isPresentingPlayer;
+/// Configures Reward Ads. Call once before requesting.
+/// \param rewardSeconds ad time the user must watch before the skip button appears.
+///
+/// \param showSkipButton pass <code>false</code> to draw your own button; listen to
+/// <code>onRewardSkipAvailable()</code> and call <code>skip()</code>.
+///
+- (void)initRewardWithAccountId:(NSInteger)accountId env:(enum WIEnvironment)env vastLoadTimeout:(float)vastLoadTimeout loadVideoTimeout:(NSTimeInterval)loadVideoTimeout bufferingVideoTimeout:(NSTimeInterval)bufferingVideoTimeout bitrate:(NSInteger)bitrate logLevel:(enum WILevelLog)logLevel rewardSeconds:(NSInteger)rewardSeconds showSkipButton:(BOOL)showSkipButton SWIFT_METHOD_FAMILY(none);
+/// Loads a reward session and plays it in a full-screen player presented from
+/// <code>viewController</code>. Nothing is presented when there is no ad (<code>onRewardNoAds()</code>).
+- (void)presentFrom:(UIViewController * _Nonnull)viewController requestData:(WIRewardAdData * _Nonnull)requestData delegate:(id <WIRewardAdDelegate> _Nullable)delegate orientation:(enum WIRewardAdOrientation)orientation;
+/// Loads a reward session and plays it inside <code>container</code>. The host owns the screen:
+/// orientation, status bar and removing its own chrome are up to the app.
+- (void)requestAdsWithRequestData:(WIRewardAdData * _Nonnull)requestData container:(UIView * _Nonnull)container viewController:(UIViewController * _Nonnull)viewController delegate:(id <WIRewardAdDelegate> _Nullable)delegate;
+/// Holds playback, e.g. while the host shows its “leave?” popup.
+- (void)pause;
+- (void)resume;
+/// Ends the session with the reward. Has no effect before <code>onRewardSkipAvailable()</code>.
+- (BOOL)skip;
+/// Ends the session now. Before the skip threshold the view does not count; after it the
+/// reward is kept, the same as tapping skip.
+- (void)destroy;
+- (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
+@end
+
+/// Orientation of the full-screen reward player opened by <code>present(from:)</code>.
+/// <code>auto</code> (the default) keeps following the device; <code>current</code>, <code>portrait</code> and <code>landscape</code> are
+/// decided when the player opens and stay fixed for the whole session.
+typedef SWIFT_ENUM(NSInteger, WIRewardAdOrientation, open) {
+/// Keep whatever orientation the app is in when the player opens.
+  WIRewardAdOrientationCurrent = 0,
+  WIRewardAdOrientationPortrait = 1,
+  WIRewardAdOrientationLandscape = 2,
+/// Rotate with the device, within the orientations the app allows.
+  WIRewardAdOrientationAuto = 3,
+};
+
 @class NSURL;
 SWIFT_CLASS("_TtC5WISDK14WIStreamSource")
 @interface WIStreamSource : NSObject
@@ -902,6 +998,9 @@ SWIFT_CLASS("_TtC5WISDK11WIWebAction")
 
 SWIFT_CLASS("_TtC5WISDK15WIWelcomeAdData")
 @interface WIWelcomeAdData : NSObject
+/// Encrypted user string from the host app, forwarded untouched to the Ads Server for
+/// reconciliation. Leave nil when the app has none. Never logged by the SDK.
+@property (nonatomic, copy) NSString * _Nullable userInfo;
 - (nonnull instancetype)initWithAccountId:(NSString * _Nullable)accountId transId:(NSString * _Nullable)transId age:(NSInteger)age gender:(enum WIGender)gender userId:(NSString * _Nonnull)userId userImpressionLimit:(NSInteger)userImpressionLimit adPendingTime:(NSInteger)adPendingTime env:(enum WIEnvironment)env segments:(NSString * _Nonnull)segments OBJC_DESIGNATED_INITIALIZER;
 - (nonnull instancetype)initWithAccountId:(NSString * _Nullable)accountId transId:(NSString * _Nullable)transId age:(NSInteger)age gender:(enum WIGender)gender userId:(NSString * _Nonnull)userId userImpressionLimit:(NSInteger)userImpressionLimit adPendingTime:(NSInteger)adPendingTime domainUrl:(NSString * _Nullable)domainUrl env:(enum WIEnvironment)env segments:(NSString * _Nonnull)segments OBJC_DESIGNATED_INITIALIZER;
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
@@ -923,8 +1022,6 @@ SWIFT_PROTOCOL("_TtP5WISDK19WIWelcomeAdDelegate_")
 SWIFT_CLASS("_TtC5WISDK18WIWelcomeAdManager")
 @interface WIWelcomeAdManager : NSObject <WIWelcomeAdDelegate>
 - (void)requestAdsWithRequestData:(WIWelcomeAdData * _Nonnull)requestData container:(UIView * _Null_unspecified)container viewController:(UIViewController * _Nonnull)viewController delegate:(id <WIWelcomeAdDelegate> _Nullable)delegate vastLoadTimeout:(float)vastLoadTimeout loadVideoTimeout:(NSTimeInterval)loadVideoTimeout bufferingVideoTimeout:(NSTimeInterval)bufferingVideoTimeout bitrate:(NSInteger)bitrate skipDuration:(NSInteger)skipDuration levelLog:(enum WILevelLog)levelLog friendlyObstructionList:(NSArray<IMAFriendlyObstruction *> * _Nullable)friendlyObstructionList;
-/// Sets the welcome video ad playback volume, clamped to [0.0, 1.0] (relative to device volume).
-- (void)setVolume:(float)volume;
 /// Tears down whichever welcome ad view is currently live. Only one of these
 /// is ever non-nil at a time (the format decides which), so no format check
 /// is needed - destroying the VAST/COMBO views is what stops IMA audio.

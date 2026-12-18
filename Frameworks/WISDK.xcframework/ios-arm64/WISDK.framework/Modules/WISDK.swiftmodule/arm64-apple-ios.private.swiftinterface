@@ -73,6 +73,7 @@ import _SwiftConcurrencyShims
   @objc optional func wiResumeSkipButton()
 }
 @objc public class WIWelcomeAdData : ObjectiveC::NSObject {
+  @objc public var userInfo: Swift::String?
   @objc public init(accountId: Swift::String?, transId: Swift::String?, age: Swift::Int, gender: WISDK::WIGender, userId: Swift::String, userImpressionLimit: Swift::Int, adPendingTime: Swift::Int, env: WISDK::WIEnvironment, segments: Swift::String)
   @objc public init(accountId: Swift::String?, transId: Swift::String?, age: Swift::Int, gender: WISDK::WIGender, userId: Swift::String, userImpressionLimit: Swift::Int, adPendingTime: Swift::Int, domainUrl: Swift::String?, env: WISDK::WIEnvironment, segments: Swift::String)
   @objc deinit
@@ -98,7 +99,6 @@ import _SwiftConcurrencyShims
   @objc public func contentComplete()
   @objc public func movedToBackground()
   @objc public func resume()
-  @objc public func setVolume(_ volume: Swift::Float)
   @objc public func skip()
   @objc public func discardAdBreak()
   @objc public func destroy()
@@ -180,6 +180,7 @@ public let WIAdBannerSizeUnspecified: CoreFoundation::CGFloat
   @objc deinit
 }
 @objc public class WIAdBannerRequest : ObjectiveC::NSObject {
+  @objc public var userInfo: Swift::String?
   public init(position: Swift::String, accountId: Swift::String? = nil, env: WISDK::WIEnvironment, channelId: Swift::String? = nil, streamId: Swift::String? = nil, transId: Swift::String? = nil, contentType: WISDK::WIContentType, title: Swift::String? = nil, category: Swift::String? = nil, keyword: Swift::String? = nil, age: Swift::Int = 0, gender: WISDK::WIGender = .NONE, validAdSizes: [WISDK::WIAdBannerSize] = WIAdBannerSize.allSupported, userId: Swift::String? = nil, userImpressionLimit: Swift::Int = 0, segments: Swift::String? = nil, cacheTimeSec: Swift::Int = 5 * 60)
   @objc(initWithPosition:accountId:env:channelId:streamId:transId:contentType:title:category:keyword:age:gender:validAdSizeValues:userId:userImpressionLimit:segments:cacheTimeSec:) convenience public init(position: Swift::String, accountId: Swift::String?, env: WISDK::WIEnvironment, channelId: Swift::String?, streamId: Swift::String?, transId: Swift::String?, contentType: WISDK::WIContentType, title: Swift::String?, category: Swift::String?, keyword: Swift::String?, age: Swift::Int, gender: WISDK::WIGender, validAdSizeValues: [Foundation::NSNumber], userId: Swift::String?, userImpressionLimit: Swift::Int, segments: Swift::String?, cacheTimeSec: Swift::Int)
   @objc public static var defaultAdSizeValues: [Foundation::NSNumber] {
@@ -272,7 +273,7 @@ extension WISDK::WILoggable {
   @objc deinit
 }
 @objc public enum WIEnvironment : Swift::Int, Swift::RawRepresentable {
-  case SANDBOX, PRODUCTION, VIETTEL_PRODUCTION, WIINVENT_PRODUCTION, CUSTOM
+  case SANDBOX, PRODUCTION, VIETTEL_PRODUCTION, WIINVENT_PRODUCTION
   public typealias RawValue = Swift::String
   public var rawValue: WISDK::WIEnvironment.WISDK::RawValue {
     get
@@ -309,6 +310,7 @@ extension WISDK::WILoggable {
   @objc deinit
 }
 @objc public class WI3rdBannerAdData : ObjectiveC::NSObject {
+  @objc public var userInfo: Swift::String?
   @objc public init(position: Swift::String, accountId: Swift::String? = nil, env: WISDK::WIEnvironment, channelId: Swift::String? = nil, streamId: Swift::String? = nil, transId: Swift::String?, contentType: WISDK::WIContentType, title: Swift::String?, category: Swift::String?, keyword: Swift::String?, age: Swift::Int, gender: WISDK::WIGender, adSize: WISDK::WI3rdBannerAdSize, userId: Swift::String?, userImpressionLimit: Swift::Int, adPendingTime: Swift::Int, segments: Swift::String?, padding: UIKit::UIEdgeInsets = .zero, cacheTimeSec: Swift::Int = 5 * 60)
   @objc deinit
 }
@@ -366,6 +368,7 @@ extension WISDK::WI3rdBannerReusableManager {
   @objc deinit
 }
 @objc public class WIAdsRequestData : ObjectiveC::NSObject {
+  @objc public var userInfo: Swift::String?
   @objc public init(channelId: Swift::String? = nil, streamId: Swift::String? = nil, transId: Swift::String?, contentType: WISDK::WIContentType, title: Swift::String?, category: Swift::String?, keyword: Swift::String?, age: Swift::Int, gender: WISDK::WIGender, userId: Swift::String, userImpressionLimit: Swift::Int, adPendingTime: Swift::Int, segments: Swift::String)
   @objc deinit
 }
@@ -476,21 +479,17 @@ extension UIKit::UICollectionView {
   @objc public init(accountId: Swift::String?, channelId: Swift::String?, streamId: Swift::String?, token: Swift::String?, env: WISDK::WIEnvironment)
   @objc deinit
 }
-@objc @_inheritsConvenienceInitializers open class WIDomainFactory : ObjectiveC::NSObject {
-  @objc public var domainCustom: Swift::String?
-  @objc public class func shared() -> WISDK::WIDomainFactory
-  public func setDomainCustom(_ domain: Swift::String?)
+@_hasMissingDesignatedInitializers open class WIDomainFactory {
+  public class func shared() -> WISDK::WIDomainFactory
   public func getGameUrl(env: WISDK::WIEnvironment) -> Swift::String
   public func getOverlayUrl(type: WISDK::WIOverlayData.WISDK::OverlayType, env: WISDK::WIEnvironment) -> Swift::String
   public func welcomeWebViewUrl(domainUrl: Swift::String?, env: WISDK::WIEnvironment) -> Swift::String
-  @objc public func getDomain(env: WISDK::WIEnvironment) -> Swift::String
-  @objc override dynamic public init()
+  public func getDomain(env: WISDK::WIEnvironment) -> Swift::String
   @objc deinit
 }
 @objc @_inheritsConvenienceInitializers open class WIWelcomeAdManager : ObjectiveC::NSObject, WISDK::WIWelcomeAdDelegate {
   public class func shared() -> WISDK::WIWelcomeAdManager
   @objc public func requestAds(requestData: WISDK::WIWelcomeAdData, container: UIKit::UIView!, viewController: UIKit::UIViewController, delegate: (any WISDK::WIWelcomeAdDelegate)?, vastLoadTimeout: Swift::Float = 10, loadVideoTimeout: Foundation::TimeInterval = 10, bufferingVideoTimeout: Foundation::TimeInterval = 10, bitrate: Swift::Int = 2500, skipDuration: Swift::Int = 0, levelLog: WISDK::WILevelLog = WILevelLog.NODE, friendlyObstructionList: [GoogleInteractiveMediaAds::IMAFriendlyObstruction]? = nil)
-  @objc public func setVolume(_ volume: Swift::Float)
   @objc public func remove()
   @objc public func onDisplayAds()
   @objc public func onNoAds()
@@ -520,6 +519,49 @@ extension UIKit::UICollectionView {
 }
 @objc public class WIReportAdMetadata : ObjectiveC::NSObject {
   @objc public init(tenantId: Swift::String, env: WISDK::WIEnvironment, campaignId: Swift::String, adId: Swift::String, adName: Swift::String, wrapperIds: [Swift::String], adType: Swift::String, userId: Swift::String = "")
+  @objc deinit
+}
+@objc public class WIRewardAdData : ObjectiveC::NSObject {
+  @objc public var userInfo: Swift::String?
+  @objc public init(sessionId: Swift::String, userId: Swift::String, streamId: Swift::String? = nil, channelId: Swift::String? = nil, contentType: WISDK::WIContentType = WIContentType.TV, transId: Swift::String? = nil, title: Swift::String? = nil, category: Swift::String? = nil, keyword: Swift::String? = nil, age: Swift::Int = 0, gender: WISDK::WIGender = WIGender.NONE, segments: Swift::String = "")
+  @objc deinit
+}
+@objc public enum WIRewardAdOrientation : Swift::Int {
+  case current
+  case portrait
+  case landscape
+  case auto
+  public init?(rawValue: Swift::Int)
+  public typealias RawValue = Swift::Int
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+@objc public protocol WIRewardAdDelegate {
+  @objc func onRewardAdsDisplay()
+  @objc func onRewardNoAds()
+  @objc func onRewardAdImpression(index: Swift::Int, campaignId: Swift::Int64)
+  @objc func onRewardAdComplete(index: Swift::Int, campaignId: Swift::Int64)
+  @objc func onRewardAdClick(index: Swift::Int, campaignId: Swift::Int64)
+  @objc func onRewardSkipAvailable()
+  @objc func onRewardAdsError()
+  @objc func onRewardResult(rewarded: Swift::Bool)
+  @objc func onRewardAdsDismiss()
+}
+@_inheritsConvenienceInitializers @objc public class WIRewardAdManager : ObjectiveC::NSObject {
+  @objc public class func shared() -> WISDK::WIRewardAdManager
+  @objc public var isPresentingPlayer: Swift::Bool {
+    @objc get
+  }
+  @objc public func initReward(accountId: Swift::Int, env: WISDK::WIEnvironment, vastLoadTimeout: Swift::Float = 10, loadVideoTimeout: Foundation::TimeInterval = 10, bufferingVideoTimeout: Foundation::TimeInterval = 10, bitrate: Swift::Int = 2500, logLevel: WISDK::WILevelLog = WILevelLog.NODE, rewardSeconds: Swift::Int = 30, showSkipButton: Swift::Bool = true)
+  @objc public func present(from viewController: UIKit::UIViewController, requestData: WISDK::WIRewardAdData, delegate: (any WISDK::WIRewardAdDelegate)?, orientation: WISDK::WIRewardAdOrientation = WIRewardAdOrientation.auto)
+  @objc public func requestAds(requestData: WISDK::WIRewardAdData, container: UIKit::UIView, viewController: UIKit::UIViewController, delegate: (any WISDK::WIRewardAdDelegate)?)
+  @objc public func pause()
+  @objc public func resume()
+  @discardableResult
+  @objc public func skip() -> Swift::Bool
+  @objc public func destroy()
+  @objc override dynamic public init()
   @objc deinit
 }
 extension WISDK::WIGameWebAction.WISDK::TypeAction : Swift::Equatable {}
@@ -558,3 +600,6 @@ extension WISDK::WIClickThroughType : Swift::Hashable {}
 extension WISDK::WIReasonReport : Swift::Equatable {}
 extension WISDK::WIReasonReport : Swift::Hashable {}
 extension WISDK::WIReasonReport : Swift::RawRepresentable {}
+extension WISDK::WIRewardAdOrientation : Swift::Equatable {}
+extension WISDK::WIRewardAdOrientation : Swift::Hashable {}
+extension WISDK::WIRewardAdOrientation : Swift::RawRepresentable {}
