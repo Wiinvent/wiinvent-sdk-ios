@@ -27038,7 +27038,7 @@
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/reportad\/WIReportAdMetadata.swift",
       "kind": "StringLiteral",
-      "offset": 1099,
+      "offset": 1300,
       "length": 2,
       "value": "\"\""
     },
@@ -28137,21 +28137,126 @@
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardVmap.swift",
       "kind": "IntegerLiteral",
-      "offset": 1199,
+      "offset": 4249,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardVmap.swift",
+      "kind": "Array",
+      "offset": 4280,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardVmap.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4401,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardVmap.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4430,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardVmap.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4460,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardVmap.swift",
+      "kind": "Array",
+      "offset": 4502,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardVmap.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5218,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardVmap.swift",
+      "kind": "Array",
+      "offset": 5284,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardVmap.swift",
+      "kind": "BooleanLiteral",
+      "offset": 5319,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardVmap.swift",
       "kind": "StringLiteral",
-      "offset": 1268,
+      "offset": 5352,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardVmap.swift",
+      "kind": "Array",
+      "offset": 5392,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardVmap.swift",
+      "kind": "Array",
+      "offset": 5428,
+      "length": 31,
+      "value": "[\"VMAP\", \"AdBreak\", \"AdSource\"]"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardVmap.swift",
+      "kind": "Array",
+      "offset": 5498,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardVmap.swift",
+      "kind": "BooleanLiteral",
+      "offset": 5536,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardVmap.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5580,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardVmap.swift",
+      "kind": "BooleanLiteral",
+      "offset": 5628,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardVmap.swift",
+      "kind": "BooleanLiteral",
+      "offset": 5790,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardVmap.swift",
       "kind": "Dictionary",
-      "offset": 1669,
+      "offset": 6543,
       "length": 3,
       "value": "[]"
     },
@@ -28284,16 +28389,30 @@
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdView.swift",
       "kind": "IntegerLiteral",
-      "offset": 4766,
+      "offset": 4921,
       "length": 2,
       "value": "12"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdView.swift",
       "kind": "FloatLiteral",
-      "offset": 27346,
+      "offset": 29133,
       "length": 3,
       "value": "3.0"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdView.swift",
+      "kind": "Array",
+      "offset": 33448,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdView.swift",
+      "kind": "Array",
+      "offset": 33511,
+      "length": 2,
+      "value": "[]"
     },
     {
       "filePath": "\/Users\/khiennguyen\/WorkSpace\/WiinventSDK\/IOS\/WISDK\/WISDK\/rewardad\/WIRewardAdViewController.swift",
