@@ -684,6 +684,8 @@ SWIFT_CLASS("_TtC5WISDK20WIAdsInStreamManager")
 - (void)contentComplete;
 - (void)movedToBackground;
 - (void)resume;
+/// Sets the video ad playback volume, clamped to [0.0, 1.0] (relative to device volume).
+- (void)setVolume:(float)volume;
 - (void)skip;
 - (void)discardAdBreak;
 - (void)destroy;
@@ -723,11 +725,20 @@ typedef SWIFT_ENUM(NSInteger, WIContentType, open) {
   WIContentTypeSHORT_VOD = 3,
 };
 
+SWIFT_CLASS("_TtC5WISDK15WIDomainFactory")
+@interface WIDomainFactory : NSObject
+@property (nonatomic, copy) NSString * _Nullable domainCustom;
++ (WIDomainFactory * _Nonnull)shared SWIFT_WARN_UNUSED_RESULT;
+- (NSString * _Nonnull)getDomainWithEnv:(enum WIEnvironment)env SWIFT_WARN_UNUSED_RESULT;
+- (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
+@end
+
 typedef SWIFT_ENUM(NSInteger, WIEnvironment, open) {
   WIEnvironmentSANDBOX = 0,
   WIEnvironmentPRODUCTION = 1,
   WIEnvironmentVIETTEL_PRODUCTION = 2,
   WIEnvironmentWIINVENT_PRODUCTION = 3,
+  WIEnvironmentCUSTOM = 4,
 };
 
 SWIFT_CLASS("_TtC5WISDK10WIGameData")
@@ -900,7 +911,7 @@ SWIFT_CLASS("_TtC5WISDK14WIRewardAdData")
 /// A session ends in exactly one of two ways:
 /// <ul>
 ///   <li>
-///     <code>onRewardNoAds()</code> — nothing was ever shown (no campaign, invalid request, load failure).
+///     <code>onRewardNoAds()</code> — nothing was ever shown (no campaign, invalid request, load failure or cancellation).
 ///   </li>
 ///   <li>
 ///     <code>onRewardResult(rewarded:)</code> followed by <code>onRewardAdsDismiss()</code> — ads were shown.
@@ -920,7 +931,7 @@ SWIFT_PROTOCOL("_TtP5WISDK18WIRewardAdDelegate_")
 - (void)onRewardAdClickWithIndex:(NSInteger)index campaignId:(int64_t)campaignId;
 /// The user has watched enough to leave with the reward; the skip button is now available.
 - (void)onRewardSkipAvailable;
-/// Playback failed after the player was displayed. <code>onRewardResult</code> follows.
+/// Playback or reward tracking failed after the player was displayed. <code>onRewardResult</code> follows.
 - (void)onRewardAdsError;
 /// The session is over. <code>rewarded == true</code> means the view was valid and the SDK has
 /// reported it to the Ads Server; the host should now send its Reward request.
@@ -1022,6 +1033,8 @@ SWIFT_PROTOCOL("_TtP5WISDK19WIWelcomeAdDelegate_")
 SWIFT_CLASS("_TtC5WISDK18WIWelcomeAdManager")
 @interface WIWelcomeAdManager : NSObject <WIWelcomeAdDelegate>
 - (void)requestAdsWithRequestData:(WIWelcomeAdData * _Nonnull)requestData container:(UIView * _Null_unspecified)container viewController:(UIViewController * _Nonnull)viewController delegate:(id <WIWelcomeAdDelegate> _Nullable)delegate vastLoadTimeout:(float)vastLoadTimeout loadVideoTimeout:(NSTimeInterval)loadVideoTimeout bufferingVideoTimeout:(NSTimeInterval)bufferingVideoTimeout bitrate:(NSInteger)bitrate skipDuration:(NSInteger)skipDuration levelLog:(enum WILevelLog)levelLog friendlyObstructionList:(NSArray<IMAFriendlyObstruction *> * _Nullable)friendlyObstructionList;
+/// Sets the welcome video ad playback volume, clamped to [0.0, 1.0] (relative to device volume).
+- (void)setVolume:(float)volume;
 /// Tears down whichever welcome ad view is currently live. Only one of these
 /// is ever non-nil at a time (the format decides which), so no format check
 /// is needed - destroying the VAST/COMBO views is what stops IMA audio.

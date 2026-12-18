@@ -99,6 +99,7 @@ import _SwiftConcurrencyShims
   @objc public func contentComplete()
   @objc public func movedToBackground()
   @objc public func resume()
+  @objc public func setVolume(_ volume: Swift::Float)
   @objc public func skip()
   @objc public func discardAdBreak()
   @objc public func destroy()
@@ -273,7 +274,7 @@ extension WISDK::WILoggable {
   @objc deinit
 }
 @objc public enum WIEnvironment : Swift::Int, Swift::RawRepresentable {
-  case SANDBOX, PRODUCTION, VIETTEL_PRODUCTION, WIINVENT_PRODUCTION
+  case SANDBOX, PRODUCTION, VIETTEL_PRODUCTION, WIINVENT_PRODUCTION, CUSTOM
   public typealias RawValue = Swift::String
   public var rawValue: WISDK::WIEnvironment.WISDK::RawValue {
     get
@@ -479,17 +480,21 @@ extension UIKit::UICollectionView {
   @objc public init(accountId: Swift::String?, channelId: Swift::String?, streamId: Swift::String?, token: Swift::String?, env: WISDK::WIEnvironment)
   @objc deinit
 }
-@_hasMissingDesignatedInitializers open class WIDomainFactory {
-  public class func shared() -> WISDK::WIDomainFactory
+@objc @_inheritsConvenienceInitializers open class WIDomainFactory : ObjectiveC::NSObject {
+  @objc public var domainCustom: Swift::String?
+  @objc public class func shared() -> WISDK::WIDomainFactory
+  public func setDomainCustom(_ domain: Swift::String?)
   public func getGameUrl(env: WISDK::WIEnvironment) -> Swift::String
   public func getOverlayUrl(type: WISDK::WIOverlayData.WISDK::OverlayType, env: WISDK::WIEnvironment) -> Swift::String
   public func welcomeWebViewUrl(domainUrl: Swift::String?, env: WISDK::WIEnvironment) -> Swift::String
-  public func getDomain(env: WISDK::WIEnvironment) -> Swift::String
+  @objc public func getDomain(env: WISDK::WIEnvironment) -> Swift::String
+  @objc override dynamic public init()
   @objc deinit
 }
 @objc @_inheritsConvenienceInitializers open class WIWelcomeAdManager : ObjectiveC::NSObject, WISDK::WIWelcomeAdDelegate {
   public class func shared() -> WISDK::WIWelcomeAdManager
   @objc public func requestAds(requestData: WISDK::WIWelcomeAdData, container: UIKit::UIView!, viewController: UIKit::UIViewController, delegate: (any WISDK::WIWelcomeAdDelegate)?, vastLoadTimeout: Swift::Float = 10, loadVideoTimeout: Foundation::TimeInterval = 10, bufferingVideoTimeout: Foundation::TimeInterval = 10, bitrate: Swift::Int = 2500, skipDuration: Swift::Int = 0, levelLog: WISDK::WILevelLog = WILevelLog.NODE, friendlyObstructionList: [GoogleInteractiveMediaAds::IMAFriendlyObstruction]? = nil)
+  @objc public func setVolume(_ volume: Swift::Float)
   @objc public func remove()
   @objc public func onDisplayAds()
   @objc public func onNoAds()
