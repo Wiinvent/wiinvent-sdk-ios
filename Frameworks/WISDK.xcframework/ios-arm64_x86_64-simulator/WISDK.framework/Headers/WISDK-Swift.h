@@ -972,6 +972,8 @@ SWIFT_CLASS("_TtC5WISDK17WIRewardAdManager")
 /// Holds playback, e.g. while the host shows its “leave?” popup.
 - (void)pause;
 - (void)resume;
+/// Sets the reward video ad playback volume, clamped to [0.0, 1.0] (relative to device volume).
+- (void)setVolume:(float)volume;
 /// Ends the session with the reward. Has no effect before <code>onRewardSkipAvailable()</code>.
 - (BOOL)skip;
 /// Ends the session now. Before the skip threshold the view does not count; after it the
@@ -2048,6 +2050,8 @@ SWIFT_CLASS("_TtC5WISDK17WIRewardAdManager")
 /// Holds playback, e.g. while the host shows its “leave?” popup.
 - (void)pause;
 - (void)resume;
+/// Sets the reward video ad playback volume, clamped to [0.0, 1.0] (relative to device volume).
+- (void)setVolume:(float)volume;
 /// Ends the session with the reward. Has no effect before <code>onRewardSkipAvailable()</code>.
 - (BOOL)skip;
 /// Ends the session now. Before the skip threshold the view does not count; after it the

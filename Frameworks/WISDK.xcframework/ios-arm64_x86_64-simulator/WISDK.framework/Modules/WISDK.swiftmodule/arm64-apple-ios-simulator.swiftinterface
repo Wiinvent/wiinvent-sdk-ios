@@ -563,6 +563,7 @@ extension UIKit::UICollectionView {
   @objc public func requestAds(requestData: WISDK::WIRewardAdData, container: UIKit::UIView, viewController: UIKit::UIViewController, delegate: (any WISDK::WIRewardAdDelegate)?)
   @objc public func pause()
   @objc public func resume()
+  @objc public func setVolume(_ volume: Swift::Float)
   @discardableResult
   @objc public func skip() -> Swift::Bool
   @objc public func destroy()
