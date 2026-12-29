@@ -467,6 +467,8 @@ extension UIKit::UICollectionView {
   @_Concurrency::MainActor @preconcurrency @objc public func scrollViewWillBeginZooming(_ scrollView: UIKit::UIScrollView, with view: UIKit::UIView?)
   @_Concurrency::MainActor @preconcurrency public func injectJavascript(javascript: Swift::String)
   @_Concurrency::MainActor @preconcurrency @objc open func userContentController(_ userContentController: WebKit::WKUserContentController, didReceive message: WebKit::WKScriptMessage)
+  @_Concurrency::MainActor @preconcurrency @objc public func webView(_ webView: WebKit::WKWebView, decidePolicyFor navigationAction: WebKit::WKNavigationAction, decisionHandler: @escaping (WebKit::WKNavigationActionPolicy) -> Swift::Void)
+  @_Concurrency::MainActor @preconcurrency @objc public func webView(_ webView: WebKit::WKWebView, decidePolicyFor navigationResponse: WebKit::WKNavigationResponse, decisionHandler: @escaping (WebKit::WKNavigationResponsePolicy) -> Swift::Void)
   @_Concurrency::MainActor @preconcurrency @objc public func webView(_ webView: WebKit::WKWebView, didStartProvisionalNavigation navigation: WebKit::WKNavigation!)
   @_Concurrency::MainActor @preconcurrency @objc public func webView(_ webView: WebKit::WKWebView, didFinish navigation: WebKit::WKNavigation!)
   @_Concurrency::MainActor @preconcurrency @objc public func webView(_ webView: WebKit::WKWebView, didFail navigation: WebKit::WKNavigation!, withError error: any Swift::Error)

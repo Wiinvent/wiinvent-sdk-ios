@@ -15,19 +15,19 @@ NS_ASSUME_NONNULL_BEGIN
 @protocol AVPlayerViewControllerDelegate;
 @protocol AVPictureInPictureControllerDelegate;
 
+#if TARGET_OS_IOS || (TARGET_OS_TV && __TV_OS_VERSION_MAX_ALLOWED >= 140000)
 /**
- * A proxy class for allowing the SDK to detect entering and exiting
+ * A proxy class that lets IMA SDK detect entering and exiting
  * Picture-in-Picture.
  *
- * To use the proxy, create an instance of IMAPictureInPictureProxy with the
- * Picture-in-Picture delegate as an argument, and then simply set the
- * Picture-in-Picture controller's delegate to the proxy. See
+ * To use the proxy, create an instance of <code>IMAPictureInPictureProxy</code> with the
+ * Picture-in-Picture delegate as an argument. Set the
+ * Picture-in-Picture controller's delegate to the proxy. For details, see
  * <a href="https://developers.google.com/interactive-media-ads/docs/sdks/ios/picture_in_picture">
- * Picture in Picture</a> for more details.
+ * Picture in Picture</a>.
  */
-#if TARGET_OS_IOS || (TARGET_OS_TV && __TV_OS_VERSION_MAX_ALLOWED >= 140000)
-@interface IMAPictureInPictureProxy : NSProxy <AVPictureInPictureControllerDelegate,
-                                               AVPlayerViewControllerDelegate>
+@interface IMAPictureInPictureProxy
+    : NSProxy <AVPictureInPictureControllerDelegate, AVPlayerViewControllerDelegate>
 #else
 @interface IMAPictureInPictureProxy : NSObject
 #endif

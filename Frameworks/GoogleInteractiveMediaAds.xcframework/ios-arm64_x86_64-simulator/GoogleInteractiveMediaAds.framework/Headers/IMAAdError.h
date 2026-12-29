@@ -16,7 +16,7 @@ NS_ASSUME_NONNULL_BEGIN
 /**
  * Possible error types while loading or playing ads.
  */
-typedef NS_ENUM(NSInteger, IMAErrorType){
+typedef NS_ENUM(NSInteger, IMAErrorType) {
   /**
    * An unexpected error occurred while loading or playing the ads.
    * This may mean that the SDK wasn't loaded properly.
@@ -37,7 +37,7 @@ typedef NS_ENUM(NSInteger, IMAErrorType){
 /**
  * Possible error codes raised while loading or playing ads.
  */
-typedef NS_ENUM(NSInteger, IMAErrorCode){
+typedef NS_ENUM(NSInteger, IMAErrorCode) {
   /**
    * The ad response was not recognized as a valid VAST ad.
    */
@@ -107,7 +107,8 @@ typedef NS_ENUM(NSInteger, IMAErrorCode){
    */
   kIMAError_ADSLOT_NOT_VISIBLE = 1008,
   /**
-   * Empty VAST response.
+   * A VAST response containing a single <code>&lt;VAST&gt;</code> tag with no
+   * child tags.
    */
   kIMAError_VAST_EMPTY_RESPONSE = 1009,
   /**
@@ -118,6 +119,22 @@ typedef NS_ENUM(NSInteger, IMAErrorCode){
    * There was an error initializing the stream.
    */
   kIMAError_STREAM_INITIALIZATION_FAILED = 1020,
+  /**
+   * There was an error with asset fallback.
+   */
+  kIMAError_ASSET_FALLBACK_FAILED = 1021,
+  /**
+   * The URL is invalid or is not supported by the current browser.
+   */
+  kIMAError_UNSUPPORTED_URL = 1022,
+  /**
+   * Stream initialization request timed out.
+   */
+  kIMAError_STREAM_INITIALIZATION_TIMEOUT = 1023,
+  /**
+   * Stream authorization failed.
+   */
+  kIMAError_STREAM_AUTHORIZATION_FAILED = 1024,
   /**
    * Invalid arguments were provided to SDK methods.
    */

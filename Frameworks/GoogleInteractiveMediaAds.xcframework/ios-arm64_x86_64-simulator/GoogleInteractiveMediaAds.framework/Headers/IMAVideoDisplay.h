@@ -17,7 +17,7 @@ NS_ASSUME_NONNULL_BEGIN
 /**
  * Delegate object that receives state change callbacks from IMAVideoDisplay.
  */
-@protocol IMAVideoDisplayDelegate<NSObject>
+@protocol IMAVideoDisplayDelegate <NSObject>
 
 /**
  * Informs the SDK that the ad has loaded.
@@ -197,6 +197,11 @@ NS_ASSUME_NONNULL_BEGIN
  * @param time  the time to which the stream should be seeked
  */
 - (void)seekStreamToTime:(NSTimeInterval)time;
+
+/**
+ * Called to inform the VideoDisplay to skip the current interstitial item.
+ */
+- (void)skipCurrentInterstitialItem;
 
 @end
 

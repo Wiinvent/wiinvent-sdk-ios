@@ -2,7 +2,9 @@
 
 NS_ASSUME_NONNULL_BEGIN
 
-// Stores the signal data for SecureSignals. Currently used to store signal for PCS only.
+/**
+ * Stores the signal data for Secure Signals. Stores signals for Publisher Collected Signals only.
+ */
 @interface IMASecureSignals : NSObject
 
 /**
@@ -13,6 +15,12 @@ NS_ASSUME_NONNULL_BEGIN
 
 @property(nonatomic, copy, readonly) NSString *customData;
 
+/**
+ * Initializes the <code>SecureSignals</code> object with the given custom data.
+ *
+ * @param customData The custom data to initialize the <code>SecureSignals</code> object.
+ * @return An initialized <code>SecureSignals</code> object.
+ */
 - (instancetype)initWithCustomData:(NSString *)customData NS_DESIGNATED_INITIALIZER;
 
 /**
