@@ -914,7 +914,7 @@ SWIFT_CLASS("_TtC5WISDK14WIRewardAdData")
 /// A session ends in exactly one of two ways:
 /// <ul>
 ///   <li>
-///     <code>onRewardNoAds()</code> — nothing was ever shown (no campaign, invalid request, load failure or cancellation).
+///     <code>onRewardNoAds()</code> — nothing was ever shown (no campaign, invalid request or load failure).
 ///   </li>
 ///   <li>
 ///     <code>onRewardResult(rewarded:)</code> followed by <code>onRewardAdsDismiss()</code> — ads were shown.
@@ -975,7 +975,7 @@ SWIFT_CLASS("_TtC5WISDK17WIRewardAdManager")
 /// Holds playback, e.g. while the host shows its “leave?” popup.
 - (void)pause;
 - (void)resume;
-/// Sets the reward video ad playback volume, clamped to [0.0, 1.0] (relative to device volume).
+/// Sets Reward ad volume relative to device volume, clamped to [0.0, 1.0].
 - (void)setVolume:(float)volume;
 /// Ends the session with the reward. Has no effect before <code>onRewardSkipAvailable()</code>.
 - (BOOL)skip;
@@ -1995,7 +1995,7 @@ SWIFT_CLASS("_TtC5WISDK14WIRewardAdData")
 /// A session ends in exactly one of two ways:
 /// <ul>
 ///   <li>
-///     <code>onRewardNoAds()</code> — nothing was ever shown (no campaign, invalid request, load failure or cancellation).
+///     <code>onRewardNoAds()</code> — nothing was ever shown (no campaign, invalid request or load failure).
 ///   </li>
 ///   <li>
 ///     <code>onRewardResult(rewarded:)</code> followed by <code>onRewardAdsDismiss()</code> — ads were shown.
@@ -2056,7 +2056,7 @@ SWIFT_CLASS("_TtC5WISDK17WIRewardAdManager")
 /// Holds playback, e.g. while the host shows its “leave?” popup.
 - (void)pause;
 - (void)resume;
-/// Sets the reward video ad playback volume, clamped to [0.0, 1.0] (relative to device volume).
+/// Sets Reward ad volume relative to device volume, clamped to [0.0, 1.0].
 - (void)setVolume:(float)volume;
 /// Ends the session with the reward. Has no effect before <code>onRewardSkipAvailable()</code>.
 - (BOOL)skip;
