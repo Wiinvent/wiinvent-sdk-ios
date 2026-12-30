@@ -934,10 +934,10 @@ SWIFT_PROTOCOL("_TtP5WISDK18WIRewardAdDelegate_")
 - (void)onRewardAdClickWithIndex:(NSInteger)index campaignId:(int64_t)campaignId;
 /// The user has watched enough to leave with the reward; the skip button is now available.
 - (void)onRewardSkipAvailable;
-/// Playback or reward tracking failed after the player was displayed. <code>onRewardResult</code> follows.
+/// Playback failed after the player was displayed. <code>onRewardResult</code> follows.
 - (void)onRewardAdsError;
-/// The session is over. <code>rewarded == true</code> means the view was valid and the SDK has
-/// reported it to the Ads Server; the host should now send its Reward request.
+/// The session is over. <code>rewarded == true</code> is a local result; the host should
+/// verify entitlement on its backend. The SDK does not wait for tracking confirmation.
 - (void)onRewardResultWithRewarded:(BOOL)rewarded;
 /// The reward player has been removed from screen.
 - (void)onRewardAdsDismiss;
